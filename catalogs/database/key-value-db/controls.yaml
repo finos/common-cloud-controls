@@ -40,6 +40,9 @@ imports:
       - reference-id: CCC.Core.CN15
         strength: 0 # Not yet specified
         remarks: Enforce Transaction Rate Limits
+      - reference-id: CCC.Core.CN17
+        strength: 0 # Not yet specified
+        remarks: Restrict Resource Tag Modification to Authorized Principals
 
 controls:
   - id: CCC.KVDB.CN01
@@ -355,8 +358,7 @@ controls:
       - id: CCC.KVDB.CN08.AR02
         text: |
           When tlp-amber or tlp-red data is accessed, data-plane access MUST use
-          short-lived credentials or identity-based authentication rather than
-          static long-lived keys.
+          short-lived credentials rather than static long-lived keys.
         applicability:
           - tlp-amber
           - tlp-red
@@ -418,33 +420,3 @@ controls:
           - reference-id: SC-7
             remarks: Boundary Protection
 
-  - id: CCC.KVDB.CN10
-    group: Resource
-    title: Restrict Resource Tag Modification to Authorized Principals
-    objective: |
-      Ensure that resource tags cannot be altered except by explicitly authorized
-      principals.
-    assessment-requirements:
-      - id: CCC.KVDB.CN10.AR01
-        text: |
-          When a tag modification is attempted, the service MUST verify the
-          caller is explicitly authorized for tag management AND deny the
-          attempt otherwise.
-        applicability:
-          - tlp-green
-          - tlp-amber
-          - tlp-red
-        recommendation: |
-          Monitor tag changes as configuration changes and alert on unexpected
-          modifications to tags used by policy or billing.
-    threats:
-      - reference-id: CCC
-        entries:
-          - reference-id: CCC.Core.TH13
-            strength: 8
-            remarks: Resource Tags are Manipulated
-    guidelines:
-      - reference-id: NIST_800_53
-        entries:
-          - reference-id: AC-3
-            remarks: Access Enforcement
