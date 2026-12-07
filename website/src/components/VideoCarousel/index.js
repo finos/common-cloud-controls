@@ -37,7 +37,7 @@ function NavButton({ onClick, direction }) {
       onMouseLeave={() => setHovered(false)}
       aria-label={direction === "prev" ? "Previous video" : "Next video"}
       style={{
-        background: hovered ? "var(--gf-color-accent-soft)" : "var(--gf-color-accent)",
+        background: hovered ? "var(--gf-color-button-bg-hover)" : "var(--gf-color-button-bg)",
         border: "none",
         borderRadius: "50%",
         width: "2.75rem",
@@ -46,7 +46,7 @@ function NavButton({ onClick, direction }) {
         alignItems: "center",
         justifyContent: "center",
         cursor: "pointer",
-        color: "#fff",
+        color: "var(--gf-color-button-text)",
         flexShrink: 0,
         transition: "background 0.15s",
       }}

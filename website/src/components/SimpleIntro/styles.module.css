@@ -30,7 +30,7 @@ h2{
 	text-align: center;
 	font-family: 'metropolis';
 	font-weight: 600;
-	color: var(--gf-color-accent-strong);
+	color: var(--gf-color-heading);
 }
 
 .strap {
@@ -57,19 +57,21 @@ html[data-theme=dark] .cta {
 	max-width: 15rem;
 
 	border-radius: 0.75rem;
-	box-shadow: 0 4px 14px rgba(67, 77, 103, 0.4);
+	box-shadow: 0 4px 14px #434d6766;
 
-	background: var(--gf-color-accent-strong);
-	color: #fff;
+	background: var(--gf-color-button-bg);
+	color: var(--gf-color-button-text);
 
 	font-weight: 600;
 
-	transition: filter 0.2s, transform 0.2s;
+	transition: background 0.2s, transform 0.2s;
 }
 
 .button:hover {
 	text-decoration: none;
-	color: var(--gf-color-text-subtle);
+	background: var(--gf-color-button-bg-hover);
+	color: var(--gf-color-button-text);
+	transform: translateY(-1px);
 }
 
 .catalogPreview{

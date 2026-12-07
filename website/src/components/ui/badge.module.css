@@ -11,8 +11,8 @@
 }
 
 .default {
-  background: var(--gf-color-accent);
-  color: #fff;
+  background: var(--gf-color-button-bg);
+  color: var(--gf-color-button-text);
 }
 
 .secondary {

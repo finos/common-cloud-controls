@@ -108,7 +108,7 @@ export default function TheStory() {
       />
 
       <div style={{ maxWidth: "780px", margin: "0 auto 2.5rem auto" }}>
-        <h3 className={styles.h3} style={{  color: "var(--gf-color-accent-strong)"}}>Who Is It For?</h3>
+        <h3 className={styles.h3} style={{  color: "var(--gf-color-heading)"}}>Who Is It For?</h3>
       </div>
       <div className={styles.audienceGrid}>
         {audiences.map(({ label, body }) => (

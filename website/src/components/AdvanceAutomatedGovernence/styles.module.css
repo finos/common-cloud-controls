@@ -44,7 +44,7 @@
 }
 
 .stepVerb {
-  color: var(--gf-color-accent);
+  color: var(--gf-color-heading);
 }
 
 .stepBody {
@@ -59,7 +59,7 @@
   font-weight: 600;
   font-family: 'metropolis';
   text-align: center;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
   margin-top: 1rem;
   margin-bottom: 2rem;
 }
@@ -83,7 +83,7 @@
   font-weight: 700;
   text-align: left;
   margin-bottom: 2rem;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
 }
 
 .catalogsLayout {
@@ -117,5 +117,5 @@
 
 h1{
   font-size: 2.5rem;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
 }

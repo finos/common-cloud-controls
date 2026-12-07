@@ -70,10 +70,10 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
                             to={vPath}
                             style={{
                               padding: "0.4rem 1rem",
-                              border: "1px solid rgba(0,134,191,0.3)",
+                              border: "1px solid var(--gf-color-border-strong)",
                               borderRadius: "6px",
-                              background: i === 0 ? "#effbff" : "transparent",
-                              color: "#0086bf",
+                              background: i === 0 ? "var(--gf-color-surface)" : "transparent",
+                              color: "var(--gf-color-accent)",
                               fontWeight: i === 0 ? 600 : 400,
                               fontSize: "0.9rem",
                               textDecoration: "none",

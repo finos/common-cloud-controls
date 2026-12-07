@@ -55,7 +55,8 @@
 
 .sidebar details > summary:hover,
 .sidebar details > summary.categoryActive {
-  background: rgba(0, 181, 226, 0.15);
+  background: var(--gf-color-hover-bg);
+  color: var(--gf-color-hover-text);
 }
 
 .chevron {
@@ -86,15 +87,15 @@
 }
 
 .serviceLink:hover {
-  background: rgba(0, 181, 226, 0.1);
+  background: var(--gf-color-hover-bg);
   text-decoration: none;
-  color: var(--gf-color-accent);
+  color: var(--gf-color-hover-text);
 }
 
 .serviceLink.active {
-  background: rgba(0, 181, 226, 0.1);
+  background: var(--gf-color-hover-bg);
   font-weight: 600;
-  color: var(--gf-color-accent);
+  color: var(--gf-color-hover-text);
 }
 
 /* PageSidebar-specific classes (imported by PageSidebar/index.tsx) */
@@ -111,9 +112,9 @@
 }
 
 .titleLink:hover {
-  background: rgba(0, 181, 226, 0.1);
+  background: var(--gf-color-hover-bg);
   text-decoration: none;
-  color: var(--gf-color-accent);
+  color: var(--gf-color-hover-text);
 }
 
 .sectionLink {
@@ -128,41 +129,7 @@
 }
 
 .sectionLink:hover {
-  background: rgba(0, 181, 226, 0.1);
+  background: var(--gf-color-hover-bg);
   text-decoration: none;
-  color: var(--gf-color-accent);
-}
-
-:global([data-theme="dark"]) .sidebar {
-  background-color: #111;
-  border-color: rgba(0, 181, 226, 0.15);
-}
-
-:global([data-theme="dark"]) .typeTitle {
-  color: var(--gf-color-accent-light);
-  border-bottom-color: rgba(0, 181, 226, 0.15);
-}
-
-:global([data-theme="dark"]) .sidebar details > summary,
-:global([data-theme="dark"]) .serviceLink {
-  color: var(--gf-color-accent-light);
-}
-
-:global([data-theme="dark"]) .sidebar details > summary:hover,
-:global([data-theme="dark"]) .sidebar details > summary.categoryActive,
-:global([data-theme="dark"]) .serviceLink:hover,
-:global([data-theme="dark"]) .serviceLink.active {
-  background: rgba(0, 181, 226, 0.15);
-  color: var(--gf-color-accent-light);
-}
-
-:global([data-theme="dark"]) .titleLink,
-:global([data-theme="dark"]) .sectionLink {
-  color: var(--gf-color-accent-light);
-}
-
-:global([data-theme="dark"]) .titleLink:hover,
-:global([data-theme="dark"]) .sectionLink:hover {
-  background: rgba(0, 181, 226, 0.15);
-  color: var(--gf-color-accent-light);
+  color: var(--gf-color-hover-text);
 }

@@ -41,7 +41,7 @@ function CatalogTypeSection({ type, title, label }: { type: string; title: strin
           {label}
         </p>
       )}
-      <h2 style={{ margin: "0 0 1.5rem", color: "var(--gf-color-accent-strong)", lineHeight: 1.2, textAlign: "center" }}>
+      <h2 style={{ margin: "0 0 1.5rem", color: "var(--gf-color-heading)", lineHeight: 1.2, textAlign: "center" }}>
         {title}
       </h2>
 

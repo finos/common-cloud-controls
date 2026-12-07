@@ -4,8 +4,89 @@
  * work well for content-centric websites.
  */
 
-/* You can override the default Infima variables here. */
+/*
+ * Colour ramps (FINOS brand guidelines, see issue #1319).
+ * Each 500 step is the brand colour; lighter steps mix it with white and
+ * darker steps with black. Components should use the semantic --gf-color-*
+ * tokens below rather than referencing ramp steps directly.
+ */
 :root {
+  --finos-light-blue-50: #e5f8fc;
+  --finos-light-blue-100: #ccf0f9;
+  --finos-light-blue-200: #99e1f3;
+  --finos-light-blue-300: #66d3ee;
+  --finos-light-blue-400: #33c4e8;
+  --finos-light-blue-500: #00b5e2;
+  --finos-light-blue-600: #0091b5;
+  --finos-light-blue-700: #006d88;
+  --finos-light-blue-800: #00485a;
+  --finos-light-blue-900: #00242d;
+  --finos-light-blue-950: #001217;
+
+  --finos-dark-blue-50: #e5f3f9;
+  --finos-dark-blue-100: #cce7f2;
+  --finos-dark-blue-200: #99cfe5;
+  --finos-dark-blue-300: #66b6d9;
+  --finos-dark-blue-400: #339ecc;
+  --finos-dark-blue-500: #0086bf;
+  --finos-dark-blue-600: #006b99;
+  --finos-dark-blue-700: #005073;
+  --finos-dark-blue-800: #00364c;
+  --finos-dark-blue-900: #001b26;
+  --finos-dark-blue-950: #000d13;
+
+  --finos-teal-50: #f0faf8;
+  --finos-teal-100: #e1f4f1;
+  --finos-teal-200: #c4eae3;
+  --finos-teal-300: #a6dfd6;
+  --finos-teal-400: #89d5c8;
+  --finos-teal-500: #6bcaba;
+  --finos-teal-600: #56a295;
+  --finos-teal-700: #407970;
+  --finos-teal-800: #2b514a;
+  --finos-teal-900: #152825;
+  --finos-teal-950: #0b1413;
+
+  --finos-grey-50: #f6f7f7;
+  --finos-grey-100: #eceeee;
+  --finos-grey-200: #dadedd;
+  --finos-grey-300: #c7cdcd;
+  --finos-grey-400: #b5bdbc;
+  --finos-grey-500: #a2acab;
+  --finos-grey-600: #828a89;
+  --finos-grey-700: #616767;
+  --finos-grey-800: #414544;
+  --finos-grey-900: #202222;
+  --finos-grey-950: #101111;
+
+  --finos-green-50: #ecf7ea;
+  --finos-green-100: #d9efd4;
+  --finos-green-200: #b4dfaa;
+  --finos-green-300: #8ed07f;
+  --finos-green-400: #69c055;
+  --finos-green-500: #43b02a;
+  --finos-green-600: #368d22;
+  --finos-green-700: #286a19;
+  --finos-green-800: #1b4611;
+  --finos-green-900: #0d2308;
+  --finos-green-950: #071204;
+
+  --ccc-dark-blue-50: #ebf2fe;
+  --ccc-dark-blue-100: #d8e6fd;
+  --ccc-dark-blue-200: #b1cdfb;
+  --ccc-dark-blue-300: #89b4fa;
+  --ccc-dark-blue-400: #629bf8;
+  --ccc-dark-blue-500: #3b82f6;
+  --ccc-dark-blue-600: #2f68c5;
+  --ccc-dark-blue-700: #234e94;
+  --ccc-dark-blue-800: #183462;
+  --ccc-dark-blue-900: #0c1a31;
+  --ccc-dark-blue-950: #060d19;
+
+  /*
+   * Light mode: FINOS Light Blue. Text pairs meet WCAG AA (4.5:1) against
+   * white and --gf-color-surface.
+   */
   --ifm-color-primary: #444444;
   --ifm-color-primary-dark: #3d3d3d;
   --ifm-color-primary-darker: #3a3a3a;
@@ -13,24 +94,33 @@
   --ifm-color-primary-light: #4b4b4b;
   --ifm-color-primary-lighter: #4e4e4e;
   --ifm-color-primary-lightest: #585858;
-  --ifm-navbar-link-color: #0086bf;
-  --ifm-footer-background-color: #effbff;
+  --ifm-link-color: var(--gf-color-accent);
+  --ifm-navbar-link-color: var(--gf-color-accent);
+  --ifm-footer-background-color: var(--gf-color-surface);
 
-  --gf-color-text: #0086bf;
-  --gf-color-text-subtle: #94a3b8;
+  --gf-color-text: var(--finos-light-blue-700);
+  --gf-color-text-subtle: var(--finos-grey-700);
 
-  --gf-color-background: #e2e8f0;
-  --gf-color-background-strong: #dbeafe;
-  --gf-color-surface: #effbff;
-  --gf-color-border-strong: rgba(59, 130, 246, 0.25);
+  --gf-color-background: var(--finos-grey-100);
+  --gf-color-background-strong: var(--finos-light-blue-100);
+  --gf-color-surface: var(--finos-light-blue-50);
+  --gf-color-border-strong: var(--finos-light-blue-200);
 
-  --gf-color-accent: #0086bf;
-  --gf-color-accent-light: #00b5e2;
-  --gf-color-accent-soft: rgba(59, 130, 246, 0.2);
-  --gf-color-accent-strong: #1e3a8a;
+  --gf-color-accent: var(--finos-light-blue-700);
+  --gf-color-accent-light: var(--finos-light-blue-500); /* decorative only, fails as text */
+  --gf-color-accent-soft: var(--finos-light-blue-100);
+  --gf-color-accent-strong: var(--finos-light-blue-800);
+  --gf-color-heading: var(--finos-light-blue-600); /* large text only: 3.67:1 on white */
+
+  --gf-color-hover-bg: var(--finos-light-blue-100);
+  --gf-color-hover-text: var(--finos-light-blue-700);
+
+  --gf-color-button-bg: var(--finos-light-blue-700);
+  --gf-color-button-bg-hover: var(--finos-light-blue-800);
+  --gf-color-button-text: #fff;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* Dark mode: CCC Dark Blue. */
 [data-theme="dark"] {
   --ifm-color-primary: #eeeeee;
   --ifm-color-primary-dark: #d6d6d6;
@@ -39,24 +129,28 @@
   --ifm-color-primary-light: #ffffff;
   --ifm-color-primary-lighter: #ffffff;
   --ifm-color-primary-lightest: #ffffff;
-  --ifm-footer-background-color: rgba(15, 21, 62, 0.65);;
-  --ifm-link-color: #3b82f6;
 
+  --gf-color-text: var(--finos-grey-100);
+  --gf-color-text-subtle: var(--finos-grey-400);
 
-  --gf-color-text: #e2e8f0;
-  --gf-color-text-subtle: #94a3b8;
+  --gf-color-background: var(--ccc-dark-blue-950);
+  --gf-color-background-strong: var(--ccc-dark-blue-900);
+  --gf-color-surface: var(--ccc-dark-blue-900);
+  --gf-color-border-strong: var(--ccc-dark-blue-800);
 
-  --gf-color-background: #020817;
-  --gf-color-background-strong: #dbeafe;
-  --gf-color-surface: rgba(15, 21, 62, 0.65);
-  --gf-color-border-strong: rgba(59, 130, 246, 0.25);
+  --gf-color-accent: var(--ccc-dark-blue-400);
+  --gf-color-accent-light: var(--ccc-dark-blue-300);
+  --gf-color-accent-soft: var(--ccc-dark-blue-800);
+  --gf-color-accent-strong: var(--ccc-dark-blue-300);
+  --gf-color-heading: var(--ccc-dark-blue-300);
 
-  --gf-color-accent: #3b82f6;
-  --gf-color-accent-light: #00b5e2;
-  --gf-color-accent-soft: rgba(59, 130, 246, 0.2);
-  --gf-color-accent-strong: var(--gf-color-accent);
+  --gf-color-hover-bg: var(--ccc-dark-blue-800);
+  --gf-color-hover-text: var(--ccc-dark-blue-300);
 
-    background-color:var(--gf-color-background);
+  --gf-color-button-bg: var(--ccc-dark-blue-600);
+  --gf-color-button-bg-hover: var(--ccc-dark-blue-700);
+
+  background-color: var(--gf-color-background);
 }
 
 @import url("/fonts/metropolis/metropolis.css");
@@ -82,45 +176,22 @@
   color: var(--gf-color-text);
 }
 
-html[data-theme="dark"] .navbar__inner {
-  background-color: rgba(15, 21, 62, 1);
-}
-
-html[data-theme="dark"] .navbar {
-  background-color: rgba(15, 21, 62, 1);
-}
-
 /* Navbar dropdown menu styling to match navbar */
 .dropdown__menu {
   background-color: var(--gf-color-surface);
-  border: 1px solid rgba(0, 134, 191, 0.2);
-  box-shadow: 0 4px 12px rgba(0, 134, 191, 0.1);
+  border: 1px solid var(--gf-color-border-strong);
+  box-shadow: 0 4px 12px #00000014;
 }
 
 .dropdown__link {
-  color: var(--gf-color-text);
+  color: var(--gf-color-accent);
   font-size: 0.9rem;
 }
 
 .dropdown__link:hover,
 .dropdown__link--active {
-  background-color: rgba(0, 181, 226, 0.1);
-  color: var(--gf-color-accent);
-}
-
-html[data-theme="dark"] .dropdown__menu {
-  background-color: #111;
-  border-color: rgba(0, 181, 226, 0.15);
-}
-
-html[data-theme="dark"] .dropdown__link {
-  color: #00b5e2;
-}
-
-html[data-theme="dark"] .dropdown__link:hover,
-html[data-theme="dark"] .dropdown__link--active {
-  background-color: rgba(0, 181, 226, 0.15);
-  color: #00b5e2;
+  background-color: var(--gf-color-hover-bg);
+  color: var(--gf-color-hover-text);
 }
 
 /* Hide Docusaurus heading anchor links inside article content */
@@ -167,13 +238,13 @@ html[data-theme="dark"] .dropdown__link--active {
   text-align: center;
   font-family: 'metropolis';
   font-weight: 600;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
 }
 
 .library-article-body h4 {
   margin-top: 2rem;
   font-size: 1.5rem;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
   text-align: center;
 }
 
@@ -193,44 +264,26 @@ html[data-theme="dark"] .dropdown__link--active {
 
 .library-article-body th,
 .library-article-body td {
-  border: 1px solid rgba(0, 134, 191, 0.2);
+  border: 1px solid var(--gf-color-border-strong);
   padding: 0.5rem 0.875rem;
   line-height: 1.55;
   vertical-align: top;
 }
 
 .library-article-body thead th {
-  background-color: #effbff;
-  color: #0086bf;
+  background-color: var(--gf-color-accent-soft);
+  color: var(--gf-color-accent-strong);
   font-weight: 600;
   text-align: left;
   white-space: normal;
 }
 
 .library-article-body tbody tr:nth-child(even) {
-  background-color: rgba(0, 181, 226, 0.04);
+  background-color: var(--gf-color-surface);
 }
 
 .library-article-body tbody tr:hover {
-  background-color: rgba(0, 181, 226, 0.08);
-}
-
-html[data-theme="dark"] .library-article-body th,
-html[data-theme="dark"] .library-article-body td {
-  border-color: rgba(0, 181, 226, 0.2);
-}
-
-html[data-theme="dark"] .library-article-body thead th {
-  background-color: rgba(0, 134, 191, 0.15);
-  color: #00b5e2;
-}
-
-html[data-theme="dark"] .library-article-body tbody tr:nth-child(even) {
-  background-color: rgba(0, 181, 226, 0.06);
-}
-
-html[data-theme="dark"] .library-article-body tbody tr:hover {
-  background-color: rgba(0, 181, 226, 0.12);
+  background-color: var(--gf-color-hover-bg);
 }
 
 /* Anchor target styling for test requirements */

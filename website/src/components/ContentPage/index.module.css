@@ -20,7 +20,7 @@
   text-align: center;
   font-family: 'metropolis';
   font-weight: 600;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
 }
 
 .pageTitleWithSubtitle {

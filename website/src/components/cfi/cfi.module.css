@@ -4,7 +4,7 @@
   font-size: 1.75rem;
   font-weight: 700;
   text-align: center;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
   margin: 0;
 }
 
@@ -17,7 +17,7 @@
 
 .tableNavy td,
 .tableNavy td a {
-  color: rgb(37, 99, 235);
+  color: var(--gf-color-accent);
 }
 
 .tableNavy td a:hover {
@@ -86,27 +86,27 @@
 }
 
 .pillBlue {
-  background: rgba(59, 130, 246, 0.12);
+  background: #3b82f61f;
   color: #1d4ed8;
 }
 
 .pillGreen {
-  background: rgba(34, 197, 94, 0.12);
+  background: #22c55e1f;
   color: #15803d;
 }
 
 .pillPurple {
-  background: rgba(168, 85, 247, 0.12);
+  background: #a855f71f;
   color: #7c3aed;
 }
 
 .pillGray {
-  background: rgba(100, 116, 139, 0.12);
+  background: #64748b1f;
   color: #475569;
 }
 
 .pillRed {
-  background: rgba(239, 68, 68, 0.12);
+  background: #ef44441f;
   color: #b91c1c;
 }
 
@@ -188,17 +188,17 @@
 }
 
 .downloadOcsf {
-  background: rgba(59, 130, 246, 0.12);
+  background: #3b82f61f;
   color: #1d4ed8;
 }
 
 .downloadHtml {
-  background: rgba(34, 197, 94, 0.12);
+  background: #22c55e1f;
   color: #15803d;
 }
 
 .downloadGemara {
-  background: rgba(168, 85, 247, 0.12);
+  background: #a855f71f;
   color: #7c3aed;
 }
 
@@ -216,51 +216,51 @@
 }
 
 .pillOrange {
-  background: rgba(251, 146, 60, 0.12);
+  background: #fb923c1f;
   color: #c2410c;
 }
 
 .pillYellow {
-  background: rgba(234, 179, 8, 0.12);
+  background: #eab3081f;
   color: #a16207;
 }
 
 /* Interactive pill links with hover states */
 .pillLinkBlue {
-  background: rgba(59, 130, 246, 0.12);
+  background: #3b82f61f;
   color: #1d4ed8;
   text-decoration: none;
   transition: background-color 0.15s, color 0.15s;
 }
 
 .pillLinkBlue:hover {
-  background: rgba(59, 130, 246, 0.25);
+  background: #3b82f640;
   color: #1e40af;
   text-decoration: none;
 }
 
 .pillLinkOrange {
-  background: rgba(251, 146, 60, 0.12);
+  background: #fb923c1f;
   color: #c2410c;
   text-decoration: none;
   transition: background-color 0.15s, color 0.15s;
 }
 
 .pillLinkOrange:hover {
-  background: rgba(251, 146, 60, 0.25);
+  background: #fb923c40;
   color: #9a3412;
   text-decoration: none;
 }
 
 .pillLinkGray {
-  background: rgba(100, 116, 139, 0.12);
+  background: #64748b1f;
   color: #475569;
   text-decoration: none;
   transition: background-color 0.15s, color 0.15s;
 }
 
 .pillLinkGray:hover {
-  background: rgba(100, 116, 139, 0.25);
+  background: #64748b40;
   color: #334155;
   text-decoration: none;
 }

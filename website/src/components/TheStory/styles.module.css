@@ -3,7 +3,7 @@
   font-weight: 700;
   margin-bottom: 1.5rem;
   text-align: center;
-  color: var(--gf-color-accent-strong);
+  color: var(--gf-color-heading);
 }
 
 .section {
@@ -47,7 +47,8 @@
   border-radius: 999px;
 }
 .buttonReadmore:hover {
-  background: rgba(0,181,226,0.1);
+  background: var(--gf-color-hover-bg);
+  color: var(--gf-color-hover-text);
   text-decoration: none;
 }
 
@@ -56,8 +57,8 @@
   padding: 0.6rem 1.75rem;
   border-radius: 0.75rem;
   border: none;
-  background: var(--gf-color-accent-light);
-  color: #fff;
+  background: var(--gf-color-button-bg);
+  color: var(--gf-color-button-text);
   font: inherit;
   font-weight: 600;
   font-size: 0.95rem;
@@ -67,18 +68,10 @@
   white-space: nowrap;
 }
 .buttonJourney:hover {
-  background: var(--gf-color-accent);
-  color: #fff;
+  background: var(--gf-color-button-bg-hover);
+  color: var(--gf-color-button-text);
   text-decoration: none;
-  box-shadow: 0 2px 8px rgba(0, 134, 191, 0.3);
-}
-
-:global([data-theme="dark"]) .buttonJourney {
-  background: var(--gf-color-accent);
-}
-
-:global([data-theme="dark"]) .buttonJourney:hover {
-  background: rgb(0, 100, 150);
+  box-shadow: 0 2px 8px #00000026;
 }
 
 @media screen and (max-width: 600px) {

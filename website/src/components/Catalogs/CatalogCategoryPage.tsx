@@ -178,7 +178,7 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
                           display: "flex",
                           flexDirection: "column",
                           padding: "0.75rem 1rem",
-                          border: "1px solid rgba(0,134,191,0.25)",
+                          border: "1px solid var(--gf-color-border-strong)",
                           borderRadius: "8px",
                           background: "var(--gf-color-surface)",
                           textDecoration: "none",
@@ -211,7 +211,7 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
                         key={ref.id}
                         style={{
                           padding: "0.75rem 1rem",
-                          border: "1px solid rgba(0,134,191,0.25)",
+                          border: "1px solid var(--gf-color-border-strong)",
                           borderRadius: "8px",
                           background: "var(--gf-color-surface)",
                         }}
