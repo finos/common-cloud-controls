@@ -12,6 +12,7 @@
 .pageTitle {
   margin-top: 0;
   margin-bottom: 1rem;
+  color: var(--gf-color-heading);
 }
 
 .versionPicker {

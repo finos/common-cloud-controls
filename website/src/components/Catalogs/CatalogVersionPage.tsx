@@ -69,7 +69,7 @@ export const CatalogVersionPage: React.FC<Props> = ({ data }) => (
       <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "0.9rem" }}>
         {prettifySegment(data.category)} / {prettifySegment(data.service)}
       </p>
-      <h1 style={{ marginTop: 0 }}>{data.title}</h1>
+      <h1 style={{ marginTop: 0, color: "var(--gf-color-heading)" }}>{data.title}</h1>
       <p style={{ fontSize: "0.85rem", color: "var(--ifm-color-emphasis-600)", marginBottom: "1.5rem" }}>
         Version: {data.version}
       </p>
@@ -158,7 +158,7 @@ export const CatalogTable: React.FC<{ data: CatalogVersionData }> = ({ data }) =
       </table>
       )}
       {data.imports && data.imports.length > 0 && (<div>
-        <h1>Imports</h1>
+        <h1 style={{ color: "var(--gf-color-heading)" }}>Imports</h1>
         <table style={{ marginLeft: 0 }}>
         <thead>
           <tr>

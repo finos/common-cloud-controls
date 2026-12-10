@@ -44,7 +44,7 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
         <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "0.9rem" }}>
           {prettifySegment(category)}
         </p>
-        <h1 style={{ marginTop: 0 }}>{prettifySegment(service)}</h1>
+        <h1 style={{ marginTop: 0, color: "var(--gf-color-heading)" }}>{prettifySegment(service)}</h1>
 
         {!manifestReady && <p>Loading catalog…</p>}
 

@@ -96,6 +96,8 @@
   --ifm-color-primary-lightest: #585858;
   --ifm-link-color: var(--gf-color-accent);
   --ifm-navbar-link-color: var(--gf-color-accent);
+  --ifm-navbar-link-hover-color: var(--gf-color-hover-text);
+  --ifm-navbar-link-active-color: var(--gf-color-accent);
   --ifm-footer-background-color: var(--gf-color-surface);
 
   --gf-color-text: var(--finos-light-blue-700);
@@ -114,6 +116,7 @@
 
   --gf-color-hover-bg: var(--finos-light-blue-100);
   --gf-color-hover-text: var(--finos-light-blue-700);
+  --gf-color-nav-indicator: var(--finos-light-blue-600);
 
   --gf-color-button-bg: var(--finos-light-blue-700);
   --gf-color-button-bg-hover: var(--finos-light-blue-800);
@@ -146,6 +149,7 @@
 
   --gf-color-hover-bg: var(--ccc-dark-blue-800);
   --gf-color-hover-text: var(--ccc-dark-blue-300);
+  --gf-color-nav-indicator: var(--ccc-dark-blue-500);
 
   --gf-color-button-bg: var(--ccc-dark-blue-600);
   --gf-color-button-bg-hover: var(--ccc-dark-blue-700);
@@ -192,6 +196,112 @@
 .dropdown__link--active {
   background-color: var(--gf-color-hover-bg);
   color: var(--gf-color-hover-text);
+}
+
+/*
+ * Navbar links (issue #1319): full-height hit areas with 12px side padding,
+ * bold active page with a 4px underline, and a highlight on hover or while
+ * the Ecosystem dropdown is open. Desktop only; below 996px Infima hides
+ * these items in favour of the mobile menu.
+ */
+@media (min-width: 997px) {
+  .navbar {
+    --ifm-navbar-padding-vertical: 0;
+  }
+
+  .navbar__inner {
+    height: 100%;
+  }
+
+  .navbar__items--right {
+    align-self: stretch;
+  }
+
+  .navbar__items--right > .dropdown {
+    display: flex;
+    height: 100%;
+    padding: 0;
+  }
+
+  .navbar__items--right > a.navbar__item,
+  .navbar__items--right > .dropdown > .navbar__link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 12px;
+  }
+
+  .navbar__items--right > a.navbar__item:hover,
+  .navbar__items--right > .dropdown--hoverable:hover > .navbar__link,
+  .navbar__items--right > .dropdown--show > .navbar__link,
+  .navbar__items--right > .dropdown:focus-within > .navbar__link {
+    background-color: var(--gf-color-hover-bg);
+    color: var(--gf-color-hover-text);
+  }
+
+  .navbar__items--right .navbar__link--active {
+    font-weight: 700;
+  }
+
+  .navbar__items--right .navbar__link--active::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 0;
+    height: 4px;
+    background-color: var(--gf-color-nav-indicator);
+  }
+
+  .navbar .dropdown__menu {
+    top: 100%;
+  }
+}
+
+/* Light/dark mode switch (src/theme/ColorModeToggle) */
+.theme-switch-wrapper {
+  display: flex;
+  align-items: center;
+  margin-left: 0.5rem;
+}
+
+.theme-switch {
+  position: relative;
+  width: 3rem;
+  height: 1.5rem;
+  border: 1px solid var(--gf-color-border-strong);
+  border-radius: 999px;
+  background-color: var(--gf-color-accent-soft);
+}
+
+.theme-switch__thumb {
+  position: absolute;
+  top: 50%;
+  left: 0.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background-color: var(--gf-color-accent);
+  color: var(--gf-color-background);
+  transform: translateY(-50%);
+  transition: transform 0.2s;
+}
+
+.theme-switch[aria-checked="true"] .theme-switch__thumb {
+  transform: translate(calc(1.5rem - 2px), -50%);
+}
+
+.theme-switch:focus-visible {
+  outline: 2px solid var(--gf-color-accent);
+  outline-offset: 2px;
+}
+
+.theme-switch:disabled {
+  cursor: not-allowed;
 }
 
 /* Hide Docusaurus heading anchor links inside article content */

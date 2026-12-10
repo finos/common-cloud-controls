@@ -14,7 +14,7 @@
   font-weight: 700;
   margin-bottom: 1.5rem;
   margin-top: 0;
-  color: var(--gf-color-accent);
+  color: var(--gf-color-heading);
   line-height: 1.2;
 }
 
@@ -24,6 +24,7 @@
   margin-bottom: 1.5rem;
   line-height: 1.2;
   margin-top: 0;
+  color: var(--gf-color-heading);
 }
 
 .typeButtonsRow {
