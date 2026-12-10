@@ -12,7 +12,7 @@ export function labelFromTitle(title: string): string {
 
 // Prettify a slug segment or compound slug (e.g. "ai-ml" → "AI/ML", "gen-ai" → "Gen AI").
 export function prettifySegment(s: string): string {
-  const acronyms = new Set(["ai", "ml", "iam", "vpc", "etl", "k8s", "sdk"]);
+  const acronyms = new Set(["ai", "ml", "iam", "vpc", "etl", "k8s", "sdk", "avm", "aws", "gcp", "ccc", "cfi", "finos", "grc"]);
   const parts = s.split("-");
   if (parts.every((p) => acronyms.has(p))) {
     return parts.map((p) => p.toUpperCase()).join("/");
