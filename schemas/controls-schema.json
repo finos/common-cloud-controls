@@ -80,7 +80,14 @@
                     "type": "array",
                     "items": {
                       "type": "string",
-                      "enum": ["tlp-clear", "tlp-green", "tlp-amber", "tlp-red"]
+                      "enum": [
+                        "tlp-clear",
+                        "tlp-green",
+                        "tlp-amber",
+                        "tlp-red",
+                        "behavioural",
+                        "policy"
+                      ]
                     }
                   },
                   "recommendation": {
