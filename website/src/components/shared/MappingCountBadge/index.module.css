@@ -4,7 +4,7 @@
   border-radius: 9999px;
   border: 1px solid;
   padding: 0.125rem 0.625rem;
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 500;
   white-space: nowrap;
 }

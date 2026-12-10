@@ -6,23 +6,17 @@
 .categoryLabel {
   margin: 0 0 0.25rem;
   color: var(--gf-color-text-subtle);
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .pageTitle {
-  font-size: 2.5rem;
-  font-weight: 700;
   margin-bottom: 1.5rem;
   margin-top: 0;
   color: var(--gf-color-heading);
-  line-height: 1.2;
 }
 
 .categoryTitle {
-  font-size: 2.5rem;
-  font-weight: 700;
   margin-bottom: 1.5rem;
-  line-height: 1.2;
   margin-top: 0;
   color: var(--gf-color-heading);
 }
@@ -40,8 +34,9 @@
 .descBody {
   color: var(--gf-color-text);
   line-height: 1.8;
-  font-size: 1.05rem;
+  font-size: var(--ccc-p-l-size);
   margin-bottom: 2rem;
+  max-width: var(--ccc-prose-width);
 }
 
 .serviceBlock {
@@ -49,7 +44,7 @@
 }
 
 .serviceTitle {
-  font-size: 1.5rem;
+  font-size: var(--ccc-h3-size);
   font-weight: 700;
   margin-bottom: 1rem;
   line-height: 1.3;

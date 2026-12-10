@@ -10,7 +10,6 @@
 	transition: background .3s, color .3s;
 	max-width: 35rem;
 	text-align: center;
-	font-family: 'Inter, system-ui, -apple-system, BlinkMacSystemFont';
 
 	font-weight: 600;
 	margin: auto
@@ -26,7 +25,6 @@
 }
 
 h2{
-	font-size: 2.25rem;
 	text-align: center;
 	font-family: 'metropolis';
 	font-weight: 600;

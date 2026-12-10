@@ -41,7 +41,7 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
     <div className="page-layout">
       <CatalogSidebar />
       <article style={{ flex: 1, minWidth: 0 }}>
-        <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "0.9rem" }}>
+        <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "var(--ccc-p-m-size)" }}>
           {prettifySegment(category)}
         </p>
         <h1 style={{ marginTop: 0, color: "var(--gf-color-heading)" }}>{prettifySegment(service)}</h1>
@@ -75,7 +75,7 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
                               background: i === 0 ? "var(--gf-color-surface)" : "transparent",
                               color: "var(--gf-color-accent)",
                               fontWeight: i === 0 ? 600 : 400,
-                              fontSize: "0.9rem",
+                              fontSize: "var(--ccc-p-s-size)",
                               textDecoration: "none",
                             }}
                           >

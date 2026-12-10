@@ -1,7 +1,6 @@
 /* Shared styles for all CFI pages */
 
 .sectionHeading {
-  font-size: 1.75rem;
   font-weight: 700;
   text-align: center;
   color: var(--gf-color-heading);
@@ -46,7 +45,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.25rem 0.5rem;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
 }
 
@@ -64,13 +63,13 @@
 }
 
 .subtitle {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin: 0;
 }
 
 .subtitleLg {
-  font-size: 1.125rem;
+  font-size: var(--ccc-p-l-size);
   color: var(--gf-color-text-subtle);
   margin: 0.25rem 0 0;
 }
@@ -81,7 +80,7 @@
   align-items: center;
   border-radius: 9999px;
   padding: 0.125rem 0.5rem;
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 500;
 }
 
@@ -146,7 +145,7 @@
   background: var(--gf-color-background);
   padding: 0.125rem 0.375rem;
   border-radius: 0.25rem;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-s-size);
   font-family: monospace;
 }
 
@@ -176,7 +175,7 @@
   align-items: center;
   padding: 0.125rem 0.5rem;
   border-radius: 9999px;
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 500;
   text-decoration: none;
   transition: opacity 0.15s;
@@ -204,7 +203,7 @@
 
 /* Footer */
 .footer {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   text-align: center;
 }
@@ -212,7 +211,7 @@
 /* Font weight helper (used inline in td elements) */
 .fontMono {
   font-family: monospace;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-s-size);
 }
 
 .pillOrange {
@@ -277,7 +276,7 @@
 
 /* Section subtitle (centered, used directly under sectionHeading) */
 .sectionSubtitle {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin: 0;
   text-align: center;
@@ -314,20 +313,20 @@
 
 /* Small secondary text under a value */
 .metaText {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin-top: 0.25rem;
 }
 
 .metaTextItalic {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin-top: 0.25rem;
   font-style: italic;
 }
 
 .statusDetail {
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin-top: 0.25rem;
   white-space: normal;
@@ -358,20 +357,20 @@
 /* Test result table cells */
 .findingTitle {
   font-weight: 500;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   white-space: normal;
   word-break: break-word;
 }
 
 .messageCell {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   white-space: normal;
   word-break: break-word;
 }
 
 /* Small weighted link */
 .linkSmall {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 500;
 }
 

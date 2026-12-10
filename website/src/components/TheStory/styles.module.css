@@ -1,6 +1,4 @@
 .h3 {
-  font-size: 2rem;
-  font-weight: 700;
   margin-bottom: 1.5rem;
   text-align: center;
   color: var(--gf-color-heading);
@@ -42,7 +40,7 @@
   align-items: center;
   gap: 0.4rem;
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 600;
   border-radius: 999px;
 }
@@ -61,7 +59,7 @@
   color: var(--gf-color-button-text);
   font: inherit;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: var(--ccc-p-m-size);
   text-decoration: none;
   cursor: pointer;
   transition: background 0.15s, box-shadow 0.15s;
@@ -76,4 +74,10 @@
 
 @media screen and (max-width: 600px) {
   .audienceGrid {grid-template-columns: repeat(1,1fr); margin: 0;}
+}
+
+.section p {
+  max-width: var(--ccc-prose-width);
+  margin-left: auto;
+  margin-right: auto;
 }

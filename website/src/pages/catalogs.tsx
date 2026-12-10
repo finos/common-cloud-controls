@@ -48,7 +48,7 @@ function CatalogTypeSection({ type, title, label }: { type: string; title: strin
       {body.trim() && (
         <div
           className="library-article-body"
-          style={{ color: "var(--gf-color-text)", lineHeight: 1.8, fontSize: "1.05rem" }}
+          style={{ color: "var(--gf-color-text)", lineHeight: 1.8, fontSize: "var(--ccc-p-l-size)" }}
         >
           <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
             {body}

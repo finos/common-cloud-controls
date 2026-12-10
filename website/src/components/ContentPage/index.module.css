@@ -16,7 +16,6 @@
   scroll-margin-top: 80px;
   margin-top: 3.5rem;
   margin-bottom: 1rem;
-  font-size: 2.25rem;
   text-align: center;
   font-family: 'metropolis';
   font-weight: 600;
@@ -30,7 +29,7 @@
 .body {
   color: var(--gf-color-text);
   line-height: 1.8;
-  font-size: 1.05rem;
+  font-size: var(--ccc-p-l-size);
   margin-top: 1.5rem;
 }
 

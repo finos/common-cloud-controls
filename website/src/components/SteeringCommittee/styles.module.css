@@ -3,6 +3,7 @@
   flex-wrap: wrap;
   gap: 1.25rem;
   justify-content: center;
+  margin-top: 2.5rem; 
 }
 
 .card {
@@ -63,7 +64,7 @@
 
 .orgName {
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: var(--ccc-p-m-size);
   margin: 0 0 0.25rem 0;
   color: var(--ifm-font-color-base);
 }
@@ -75,7 +76,7 @@
 }
 
 .label {
-  font-size: 0.7rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -84,7 +85,7 @@
 }
 
 .name {
-  font-size: 0.85rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   line-height: 1.4;
   transition: color 0.2s;

@@ -1,3 +1,5 @@
+@import url("/fonts/metropolis/metropolis.css");
+
 /**
  * Any CSS included here will be global. The classic template
  * bundles Infima by default. Infima is a CSS framework designed to
@@ -121,6 +123,44 @@
   --gf-color-button-bg: var(--finos-light-blue-700);
   --gf-color-button-bg-hover: var(--finos-light-blue-800);
   --gf-color-button-text: #fff;
+
+  /*
+   * Typography (issue #1319). The heading scale is the issue's scale shifted down one step, so H1
+   * is the issue's H3. Mobile sizes apply below 996px.
+   */
+  --ifm-heading-font-weight: 600;
+  --ifm-line-height-base: 1.5;
+
+  --ccc-h1-size: 2.5rem;
+  --ccc-h1-line-height: 3rem;
+  --ccc-h2-size: 2rem;
+  --ccc-h2-line-height: 2.25rem;
+  --ccc-h3-size: 1.5rem;
+  --ccc-h3-line-height: 2rem;
+  --ccc-h4-size: 1.25rem;
+  --ccc-h4-line-height: 1.75rem;
+
+  --ccc-p-l-size: 1.125rem;
+  --ccc-p-l-line-height: 1.75rem;
+  --ccc-p-m-size: 1rem;
+  --ccc-p-m-line-height: 1.5rem;
+  --ccc-p-s-size: 0.875rem; /* tight spaces only (badges, pills, metadata); nothing smaller */
+  --ccc-p-s-line-height: 1.25rem;
+
+  --ccc-prose-width: 80ch;
+}
+
+@media (max-width: 996px) {
+  :root {
+    --ccc-h1-size: 1.75rem;
+    --ccc-h1-line-height: 2.25rem;
+    --ccc-h2-size: 1.5rem;
+    --ccc-h2-line-height: 2rem;
+    --ccc-h3-size: 1.25rem;
+    --ccc-h3-line-height: 1.75rem;
+    --ccc-h4-size: 1.125rem;
+    --ccc-h4-line-height: 1.75rem;
+  }
 }
 
 /* Dark mode: CCC Dark Blue. */
@@ -157,7 +197,28 @@
   background-color: var(--gf-color-background);
 }
 
-@import url("/fonts/metropolis/metropolis.css");
+/* Heading scale: every h1–h4 follows the tokens above unless a component overrides it */
+h1 {
+  font-family: "metropolis", var(--ifm-heading-font-family);
+  font-size: var(--ccc-h1-size);
+  line-height: var(--ccc-h1-line-height);
+  color: var(--gf-color-heading);
+}
+
+h2 {
+  font-size: var(--ccc-h2-size);
+  line-height: var(--ccc-h2-line-height);
+}
+
+h3 {
+  font-size: var(--ccc-h3-size);
+  line-height: var(--ccc-h3-line-height);
+}
+
+h4 {
+  font-size: var(--ccc-h4-size);
+  line-height: var(--ccc-h4-line-height);
+}
 
 /* Global layout utilities */
 .text-center { text-align: center; }
@@ -189,7 +250,7 @@
 
 .dropdown__link {
   color: var(--gf-color-accent);
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .dropdown__link:hover,
@@ -344,18 +405,24 @@
 .library-article-body h3 {
   margin-top: 3.5rem;
   margin-bottom: 1rem;
-  font-size: 2.25rem;
   text-align: center;
   font-family: 'metropolis';
-  font-weight: 600;
   color: var(--gf-color-heading);
 }
 
 .library-article-body h4 {
   margin-top: 2rem;
-  font-size: 1.5rem;
   color: var(--gf-color-heading);
   text-align: center;
+}
+
+/* Keep prose at 60–80 characters per line (issue #1319) */
+.library-article-body p:not(td p, th p),
+.library-article-body ul,
+.library-article-body ol {
+  max-width: var(--ccc-prose-width);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Tables inside rendered markdown content */
@@ -369,7 +436,7 @@
   width: auto;
   max-width: 100%;
   margin-bottom: 1.5rem;
-  font-size: 0.925rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .library-article-body th,

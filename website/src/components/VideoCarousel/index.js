@@ -106,7 +106,7 @@ export default function VideoCarousel() {
         <div style={{ textAlign: "center", marginTop: "1.25rem" }}>
           <p
             style={{
-              fontSize: "0.95rem",
+              fontSize: "var(--ccc-p-m-size)",
               lineHeight: 1.5,
               color: "var(--gf-color-text-subtle)",
               margin: "0 0 0.75rem",
@@ -136,7 +136,7 @@ export default function VideoCarousel() {
             ))}
           </div>
 
-          <p style={{ fontSize: "0.85rem", color: "var(--gf-color-text-subtle)", margin: 0 }}>
+          <p style={{ fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-text-subtle)", margin: 0 }}>
             {current + 1} / {videos.length} — Further videos on the{" "}
             <a href="https://www.youtube.com/watch?v=8hMRahzwK3k&list=PLmPXh6nBuhJuWoOHDqG4AMPVerlWYDacD" target="_blank" rel="noopener noreferrer">
               YouTube playlist

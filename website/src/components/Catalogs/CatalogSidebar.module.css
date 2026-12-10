@@ -19,7 +19,7 @@
 }
 
 .typeTitle {
-  font-size: 0.7rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -40,7 +40,7 @@
   cursor: pointer;
   padding: 0.2rem 0.75rem;
   border-radius: 4px;
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 600;
   color: var(--gf-color-accent);
   background: transparent;
@@ -79,7 +79,7 @@
   padding: 0.2rem 0.75rem 0.2rem 1.25rem;
   border-radius: 4px;
   text-decoration: none;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-accent);
   font-weight: 400;
   background: transparent;
@@ -104,7 +104,7 @@
   padding: 0.35rem 0.75rem 0.5rem;
   border-bottom: 1px solid var(--gf-color-border-strong);
   margin-bottom: 0.4rem;
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 700;
   color: var(--gf-color-accent);
   text-decoration: none;
@@ -121,7 +121,7 @@
   display: block;
   padding: 0.2rem 0.75rem;
   border-radius: 4px;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 500;
   color: var(--gf-color-accent);
   text-decoration: none;

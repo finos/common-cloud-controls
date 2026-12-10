@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const bodyStyle = {
   color: "var(--gf-color-text-subtle)",
-  fontSize: "1.05rem",
+  fontSize: "var(--ccc-p-l-size)",
   textAlign: "center",
   lineHeight: 1.75,
 };
@@ -114,12 +114,12 @@ export default function TheStory() {
         {audiences.map(({ label, body }) => (
           <div key={label} className={styles.audienceCard}>
             <p style={{ fontWeight: 700, marginBottom: "1.0rem" }}>{label}</p>
-            <p style={{ ...bodyStyle, fontSize: "0.95rem", margin: 0 }}>{body}</p>
+            <p style={{ ...bodyStyle, fontSize: "var(--ccc-p-m-size)", margin: 0 }}>{body}</p>
           </div>
         ))}
       </div>
 
-      <p style={{ ...bodyStyle, textAlign: "center", maxWidth: "780px", margin: "2rem auto 0 auto", fontSize: "0.95rem" }}>
+      <p style={{ ...bodyStyle, textAlign: "center", maxWidth: "var(--ccc-prose-width)", margin: "2rem auto 0 auto", fontSize: "var(--ccc-p-m-size)" }}>
         
         <Link
           to="/users"

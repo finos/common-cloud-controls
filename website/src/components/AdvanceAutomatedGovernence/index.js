@@ -38,20 +38,24 @@ const journey = [
 export default function AdvanceAutomatedGovernance() {
   return (
     <div>
-      <HomeSection title="Advance Your Automated Governance">
-        <div className={styles.outerContainer}>
-          <div className={styles.timelineContainer}>
-            <div className={styles.timelineLine} />
-            {journey.map((step) => (
-              <div key={step.verb} className={styles.stepItem}>
-                <div className={styles.stepDot} />
-                <p className={styles.stepHeading}>
-                  <span className={styles.stepVerb}>{step.verb} </span>
-                  <span>{step.title}</span>
-                </p>
-                <p className={styles.stepBody}>{step.body}</p>
-              </div>
-            ))}
+      <HomeSection title={null}>
+        {/* Title and timeline share one centred block sized to the title, so the dots line up with it */}
+        <div className={styles.timelineBlock}>
+          <h1 className={styles.timelineTitle}>Advance Your Automated Governance</h1>
+          <div className={styles.outerContainer}>
+            <div className={styles.timelineContainer}>
+              <div className={styles.timelineLine} />
+              {journey.map((step) => (
+                <div key={step.verb} className={styles.stepItem}>
+                  <div className={styles.stepDot} />
+                  <p className={styles.stepHeading}>
+                    <span className={styles.stepVerb}>{step.verb} </span>
+                    <span>{step.title}</span>
+                  </p>
+                  <p className={styles.stepBody}>{step.body}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </HomeSection>

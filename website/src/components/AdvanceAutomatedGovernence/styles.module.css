@@ -1,12 +1,26 @@
-.outerContainer {
-  max-width: 850px;
+/*
+ * Centred block as wide as the page title. The timeline takes the block's
+ * width without widening it (width: 0; min-width: 100%), so the dots start
+ * at the title's left edge and the whole section stays centred.
+ */
+.timelineBlock {
+  width: fit-content;
+  max-width: 100%;
   margin: 0 auto;
+}
+
+.timelineTitle {
+  text-align: center;
+  font-weight: 600;
+}
+
+.outerContainer {
+  width: 0;
+  min-width: 100%;
   margin-top: 4rem;
 }
 
 .timelineContainer {
-  max-width: 850px;
-  margin: 0 auto;
   position: relative;
   padding-left: 2rem;
 }
@@ -51,13 +65,13 @@
   margin: 0.75rem 0 1.5rem;
   color: var(--gf-color-text-subtle);
   line-height: 1.7;
-  font-size: 0.975rem;
+  font-size: var(--ccc-p-m-size);
+  max-width: var(--ccc-prose-width);
 }
 
 .sectionTitle {
-  font-size: 2.25rem;
-  font-weight: 600;
   font-family: 'metropolis';
+  font-weight: 600;
   text-align: center;
   color: var(--gf-color-heading);
   margin-top: 1rem;
@@ -66,8 +80,11 @@
 
 .prose {
   line-height: 1.75;
-  font-size: 1.05rem;
+  font-size: var(--ccc-p-l-size);
   color: var(--gf-color-text);
+  max-width: var(--ccc-prose-width);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .accentLink {
@@ -79,8 +96,6 @@
 }
 
 .catalogsTitle {
-  font-size: 2.5rem;
-  font-weight: 700;
   text-align: left;
   margin-bottom: 2rem;
   color: var(--gf-color-heading);
@@ -115,7 +130,3 @@
 	margin-top: 0;
 }
 
-h1{
-  font-size: 2.5rem;
-  color: var(--gf-color-heading);
-}

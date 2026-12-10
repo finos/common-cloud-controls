@@ -5,7 +5,7 @@ import styles from "./styles.module.css";
 export default function LevelUp() {
   return (
     <HomeSection title="Level Up Your Process">
-      <p style={{ color: "var(--gf-color-text-subtle)", fontSize: "1.05rem", lineHeight: 1.75, maxWidth: "780px", textAlign: "center", margin: "0 auto 1rem auto" }}>
+      <p style={{ color: "var(--gf-color-text-subtle)", fontSize: "var(--ccc-p-l-size)", lineHeight: 1.75, maxWidth: "var(--ccc-prose-width)", textAlign: "center", margin: "0 auto 1rem auto" }}>
           Achieving fully automated governance requires moving from static compliance documents to executable design requirements. Here is how your team can leverage the CCC project to build a robust GRC Engineering pipeline.
         </p>
 
@@ -55,7 +55,7 @@ export default function LevelUp() {
                     {step.icon}
                   </div>
                   <p style={{ margin: "0 0 0.5rem", fontWeight: 700, fontSize: "1rem", color: "var(--gf-color-text)"}}>{step.title}</p>
-                  <p style={{ margin: 0, lineHeight: 1.7, fontSize: "0.9rem", color: "var(--gf-color-text-subtle)" }}>{step.body}</p>
+                  <p style={{ margin: 0, lineHeight: 1.7, fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-text-subtle)" }}>{step.body}</p>
                 </div>
 
               {i < arr.length - 1 && (

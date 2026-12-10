@@ -66,11 +66,11 @@ export const CatalogVersionPage: React.FC<Props> = ({ data }) => (
   <div className="page-layout">
     <CatalogSidebar />
     <article style={{ flex: 1, minWidth: 0 }}>
-      <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "0.9rem" }}>
+      <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "var(--ccc-p-m-size)" }}>
         {prettifySegment(data.category)} / {prettifySegment(data.service)}
       </p>
       <h1 style={{ marginTop: 0, color: "var(--gf-color-heading)" }}>{data.title}</h1>
-      <p style={{ fontSize: "0.85rem", color: "var(--ifm-color-emphasis-600)", marginBottom: "1.5rem" }}>
+      <p style={{ fontSize: "var(--ccc-p-m-size)", color: "var(--ifm-color-emphasis-600)", marginBottom: "1.5rem" }}>
         Version: {data.version}
       </p>
       <CatalogTable data={data} />
