@@ -839,3 +839,33 @@ controls:
           - reference-id: CCC.Core.TH06
           - reference-id: CCC.Core.TH07
           - reference-id: CCC.Core.TH16
+  - id: CCC.Core.CN17
+    group: Resource
+    title: Restrict Resource Tag Modification to Authorized Principals
+    objective: |
+      Ensure that resource tags cannot be altered except by explicitly authorized
+      principals.
+    assessment-requirements:
+      - id: CCC.Core.CN17.AR01
+        text: |
+          When a tag modification is attempted, the service MUST verify the
+          caller is explicitly authorized for tag management AND deny the
+          attempt otherwise.
+        applicability:
+          - tlp-green
+          - tlp-amber
+          - tlp-red
+        recommendation: |
+          Monitor tag changes as configuration changes and alert on unexpected
+          modifications to tags used by policy or billing.
+    threats:
+      - reference-id: CCC
+        entries:
+          - reference-id: CCC.Core.TH13
+            strength: 8
+            remarks: Resource Tags are Manipulated
+    guidelines:
+      - reference-id: NIST_800_53
+        entries:
+          - reference-id: AC-3
+            remarks: Access Enforcement
