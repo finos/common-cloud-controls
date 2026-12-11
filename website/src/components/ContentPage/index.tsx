@@ -15,8 +15,8 @@ export default function ContentPage({ subtitle, title, toc, children }: ContentP
       <div className="page-layout">
         {toc && toc.length > 0 && <PageSidebar toc={toc} title={title} />}
         <article className={styles.article}>
+          <h1 id="page-title" className={styles.pageTitle}>{title}</h1>
           {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
-          <h1 id="page-title" className={`${styles.pageTitle}${subtitle ? ` ${styles.pageTitleWithSubtitle}` : ""}`}>{title}</h1>
           <div className={`library-article-body ${styles.body}`}>
             {children}
           </div>

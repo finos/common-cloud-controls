@@ -61,7 +61,7 @@ export const CatalogSidebar: React.FC = () => {
           <details key={slug} open={categoryActive}>
             <summary className={categoryActive ? styles.categoryActive : undefined}>
               <span>{label}</span>
-              <span className={styles.chevron}>▾</span>
+              <span className={styles.chevron} aria-hidden="true" />
             </summary>
             <div className={styles.serviceLinks}>
               {services.map(({ slug: svcSlug, label: svcLabel, href }) => {

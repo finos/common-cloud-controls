@@ -206,8 +206,11 @@ h1 {
 }
 
 h2 {
+  font-family: "metropolis", var(--ifm-heading-font-family);
   font-size: var(--ccc-h2-size);
   line-height: var(--ccc-h2-line-height);
+  color: var(--gf-color-heading);
+  text-align: center;
 }
 
 h3 {
@@ -317,6 +320,12 @@ h4 {
 
   .navbar .dropdown__menu {
     top: 100%;
+  }
+
+  /* The flex link already centres the caret; Infima's inline-text nudge would push it up */
+  .navbar__items--right > .dropdown > .navbar__link::after {
+    top: 0;
+    transform: none;
   }
 }
 

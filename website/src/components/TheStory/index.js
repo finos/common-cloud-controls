@@ -113,7 +113,7 @@ export default function TheStory() {
       <div className={styles.audienceGrid}>
         {audiences.map(({ label, body }) => (
           <div key={label} className={styles.audienceCard}>
-            <p style={{ fontWeight: 700, marginBottom: "1.0rem" }}>{label}</p>
+            <p style={{ fontWeight: 700, marginBottom: "1.0rem", textAlign: "center" }}>{label}</p>
             <p style={{ ...bodyStyle, fontSize: "var(--ccc-p-m-size)", margin: 0 }}>{body}</p>
           </div>
         ))}

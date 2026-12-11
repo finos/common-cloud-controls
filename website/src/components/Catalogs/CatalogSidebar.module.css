@@ -1,7 +1,7 @@
 .sidebar {
   background-color: var(--gf-color-surface);
   border: 1px solid var(--gf-color-border-strong);
-  width: 200px;
+  width: 240px;
   flex-shrink: 0;
   position: sticky;
   top: 80px;
@@ -19,10 +19,8 @@
 }
 
 .typeTitle {
-  font-size: var(--ccc-p-s-size);
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: var(--ccc-p-m-size);
+  font-weight: 600;
   color: var(--gf-color-accent);
   padding: 0.5rem 0.75rem 0.4rem;
   border-bottom: 1px solid var(--gf-color-border-strong);
@@ -59,15 +57,21 @@
   color: var(--gf-color-hover-text);
 }
 
+/*
+ * Same caret as the navbar dropdown (Infima's border triangle, in the text
+ * colour): points right when closed, down when open.
+ */
 .chevron {
-  font-size: 0.65rem;
-  opacity: 0.6;
-  display: inline-block;
+  flex-shrink: 0;
+  border-color: currentcolor transparent;
+  border-style: solid;
+  border-width: 0.4em 0.4em 0;
+  transform: rotate(-90deg);
   transition: transform 0.2s;
 }
 
 .sidebar details[open] .chevron {
-  transform: rotate(180deg);
+  transform: none;
 }
 
 .serviceLinks {

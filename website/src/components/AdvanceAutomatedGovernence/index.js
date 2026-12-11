@@ -38,7 +38,7 @@ const journey = [
 export default function AdvanceAutomatedGovernance() {
   return (
     <div>
-      <HomeSection title={null}>
+      <HomeSection title={null} pageTop>
         {/* Title and timeline share one centred block sized to the title, so the dots line up with it */}
         <div className={styles.timelineBlock}>
           <h1 className={styles.timelineTitle}>Advance Your Automated Governance</h1>

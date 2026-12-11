@@ -11,7 +11,7 @@ export default function SimpleIntro() {
   const totals = data ? data.totals : {controls: 0, threats: 0, capabilities: 0};
   return (
     <HomeSection title="">
-        <h2>
+        <h2 className={styles.introTitle}>
           Automated Governance is Within Reach.
         </h2>
         <img
