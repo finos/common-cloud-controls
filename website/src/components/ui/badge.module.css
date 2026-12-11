@@ -4,15 +4,15 @@
   border-radius: 9999px;
   border: 1px solid transparent;
   padding: 0.125rem 0.625rem;
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 600;
   line-height: 1;
   white-space: nowrap;
 }
 
 .default {
-  background: var(--gf-color-accent);
-  color: #fff;
+  background: var(--gf-color-button-bg);
+  color: var(--gf-color-button-text);
 }
 
 .secondary {

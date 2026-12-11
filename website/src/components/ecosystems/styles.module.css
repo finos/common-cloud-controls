@@ -11,7 +11,8 @@
 .page p {
   color: var(--gf-color-text);
   line-height: 1.8;
-  font-size: 1.05rem;
+  font-size: var(--ccc-p-l-size);
+  max-width: var(--ccc-prose-width);
 }
 
 .pageHeader {
@@ -49,7 +50,7 @@
 
 .mediaCaption {
   margin: 0.75rem 0 0;
-  font-size: 0.95rem;
+  font-size: var(--ccc-p-m-size);
   line-height: 1.5;
   color: var(--gf-color-text-subtle);
   text-align: center;

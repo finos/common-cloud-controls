@@ -51,7 +51,7 @@
 }
 
 .label {
-  font-size: 0.7rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;

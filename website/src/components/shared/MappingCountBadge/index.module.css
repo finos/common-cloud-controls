@@ -4,21 +4,21 @@
   border-radius: 9999px;
   border: 1px solid;
   padding: 0.125rem 0.625rem;
-  font-size: 0.75rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 500;
   white-space: nowrap;
 }
 
 .none {
-  background: rgba(239, 68, 68, 0.1);
+  background: #ef44441a;
   color: #b91c1c;
-  border-color: rgba(239, 68, 68, 0.3);
+  border-color: #ef44444d;
 }
 
 .one {
-  background: rgba(251, 146, 60, 0.1);
+  background: #fb923c1a;
   color: #c2410c;
-  border-color: rgba(251, 146, 60, 0.3);
+  border-color: #fb923c4d;
 }
 
 .many {

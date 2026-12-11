@@ -41,7 +41,7 @@
 
 .accordionContent {
   overflow: hidden;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .accordionContent[data-state="closed"] {

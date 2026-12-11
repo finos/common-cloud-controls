@@ -243,7 +243,7 @@ export default function CFIConfigurationResult({ pageData }: { pageData: Configu
       title={`${configurationResult.product} ${configurationResult.version} - ${cfi_details.name}`}
       description={`Test results for ${configurationResult.vendor} ${configurationResult.product} ${configurationResult.version}`}
     >
-      <main className="container margin-vert--lg">
+      <main className={`container margin-bottom--lg ${styles.cfiPage}`}>
         <div className={styles.cfiMain}>
           <nav className={styles.breadcrumbNav}>
             <Link to="/cfi">CFI</Link>

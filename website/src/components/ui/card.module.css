@@ -2,7 +2,7 @@
   border-radius: 0.5rem;
   border: 1px solid var(--gf-color-border-strong);
   background: var(--gf-color-surface);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 1px 3px #00000012;
 }
 
 .cardHeader {
@@ -13,7 +13,6 @@
 }
 
 .cardTitle {
-  font-size: 1.5rem;
   font-weight: 600;
   line-height: 1;
   letter-spacing: -0.025em;
@@ -21,7 +20,7 @@
 }
 
 .cardDescription {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin: 0;
 }

@@ -41,10 +41,10 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
     <div className="page-layout">
       <CatalogSidebar />
       <article style={{ flex: 1, minWidth: 0 }}>
-        <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "0.9rem" }}>
+        <p style={{ margin: "0 0 0.25rem", color: "var(--ifm-color-emphasis-600)", fontSize: "var(--ccc-p-m-size)" }}>
           {prettifySegment(category)}
         </p>
-        <h1 style={{ marginTop: 0 }}>{prettifySegment(service)}</h1>
+        <h1 style={{ marginTop: 0, color: "var(--gf-color-heading)" }}>{prettifySegment(service)}</h1>
 
         {!manifestReady && <p>Loading catalog…</p>}
 
@@ -70,12 +70,12 @@ export const CatalogServicePage: React.FC<Props> = ({ category, service }) => {
                             to={vPath}
                             style={{
                               padding: "0.4rem 1rem",
-                              border: "1px solid rgba(0,134,191,0.3)",
+                              border: "1px solid var(--gf-color-border-strong)",
                               borderRadius: "6px",
-                              background: i === 0 ? "#effbff" : "transparent",
-                              color: "#0086bf",
+                              background: i === 0 ? "var(--gf-color-surface)" : "transparent",
+                              color: "var(--gf-color-accent)",
                               fontWeight: i === 0 ? 600 : 400,
-                              fontSize: "0.9rem",
+                              fontSize: "var(--ccc-p-s-size)",
                               textDecoration: "none",
                             }}
                           >

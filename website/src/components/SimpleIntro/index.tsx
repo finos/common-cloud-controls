@@ -11,7 +11,7 @@ export default function SimpleIntro() {
   const totals = data ? data.totals : {controls: 0, threats: 0, capabilities: 0};
   return (
     <HomeSection title="">
-        <h2>
+        <h2 className={styles.introTitle}>
           Automated Governance is Within Reach.
         </h2>
         <img
@@ -34,8 +34,6 @@ export default function SimpleIntro() {
           <Link
             to="/catalogs"
             className={styles.button}
-            onMouseEnter={(e) => { e.currentTarget.style.filter = "brightness(1.2)"; e.currentTarget.style.transform = "translateY(-1px)"; }}
-            onMouseLeave={(e) => { e.currentTarget.style.filter = "none"; e.currentTarget.style.transform = "none"; }}
           >
           Explore the Catalogs
           </Link>

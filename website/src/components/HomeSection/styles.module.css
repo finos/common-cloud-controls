@@ -1,5 +1,5 @@
 section.homeSection {
-	margin: auto;
+	margin: 0 auto; /* horizontal only: vertical auto margins absorbed spare height on short pages */
 	padding-top: 1.5rem;
 	padding-bottom: 1.5rem;
 	overflow: hidden;
@@ -7,12 +7,15 @@ section.homeSection {
 
 }
 
-h2.sectionTitle {
-	font-size: 2.5rem;
+.sectionTitle {
 	text-align: center;
 	font-family: 'metropolis';
 	font-weight: 600;
-	color: var(--gf-color-accent-strong);
+	color: var(--gf-color-heading);
+}
+
+section.homeSection.pageTop {
+	padding-top: 2.5rem;
 }
 
 div.sectionContents {
@@ -27,7 +30,5 @@ div.footerImage {
 }
 
 @media screen and  (max-width: 600px) {
-  h2.sectionTitle {font-size: 1.25rem;}
-  section.homeSection {font-size: 0.875rem;}
   div.sectionContents { padding: 0.25rem;}
 }

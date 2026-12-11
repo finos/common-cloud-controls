@@ -37,7 +37,7 @@ function NavButton({ onClick, direction }) {
       onMouseLeave={() => setHovered(false)}
       aria-label={direction === "prev" ? "Previous video" : "Next video"}
       style={{
-        background: hovered ? "var(--gf-color-accent-soft)" : "var(--gf-color-accent)",
+        background: hovered ? "var(--gf-color-button-bg-hover)" : "var(--gf-color-button-bg)",
         border: "none",
         borderRadius: "50%",
         width: "2.75rem",
@@ -46,7 +46,7 @@ function NavButton({ onClick, direction }) {
         alignItems: "center",
         justifyContent: "center",
         cursor: "pointer",
-        color: "#fff",
+        color: "var(--gf-color-button-text)",
         flexShrink: 0,
         transition: "background 0.15s",
       }}
@@ -106,7 +106,7 @@ export default function VideoCarousel() {
         <div style={{ textAlign: "center", marginTop: "1.25rem" }}>
           <p
             style={{
-              fontSize: "0.95rem",
+              fontSize: "var(--ccc-p-m-size)",
               lineHeight: 1.5,
               color: "var(--gf-color-text-subtle)",
               margin: "0 0 0.75rem",
@@ -136,7 +136,7 @@ export default function VideoCarousel() {
             ))}
           </div>
 
-          <p style={{ fontSize: "0.85rem", color: "var(--gf-color-text-subtle)", margin: 0 }}>
+          <p style={{ fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-text-subtle)", margin: 0 }}>
             {current + 1} / {videos.length} — Further videos on the{" "}
             <a href="https://www.youtube.com/watch?v=8hMRahzwK3k&list=PLmPXh6nBuhJuWoOHDqG4AMPVerlWYDacD" target="_blank" rel="noopener noreferrer">
               YouTube playlist
