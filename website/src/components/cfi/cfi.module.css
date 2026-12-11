@@ -391,3 +391,7 @@
 .mappingRow:last-child {
   border-bottom: none;
 }
+
+.cfiPage {
+  padding-top: 2.5rem;
+}

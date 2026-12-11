@@ -19,7 +19,7 @@ export default function CFIConfiguration({ pageData }: { pageData: Configuration
 
   return (
     <Layout title={`CFI - ${cfi_details.name}`} description={cfi_details.description}>
-      <main className="container margin-vert--lg">
+      <main className={`container margin-bottom--lg ${styles.cfiPage}`}>
         <div className={styles.cfiMain}>
           <nav className={styles.breadcrumbNav}>
             <Link to="/cfi">CFI</Link>
