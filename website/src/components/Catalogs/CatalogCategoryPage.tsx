@@ -158,13 +158,13 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
             <>
               <TypeButtons svcInfo={svcInfo} />
               {svcInfo.description && (
-                <p style={{ fontSize: "1.05rem", lineHeight: 1.8, color: "var(--gf-color-text)", marginTop: "1.5rem", marginBottom: "1.5rem" }}>
+                <p style={{ fontSize: "var(--ccc-p-l-size)", lineHeight: 1.8, color: "var(--gf-color-text)", marginTop: "1.5rem", marginBottom: "1.5rem", maxWidth: "var(--ccc-prose-width)" }}>
                   {svcInfo.description}
                 </p>
               )}
               {svcInfo.exampleCspServices && svcInfo.exampleCspServices.length > 0 && (
                 <div style={{ marginBottom: "1.5rem" }}>
-                  <h2 style={{ fontSize: "1.1rem", fontWeight: 600, marginBottom: "0.75rem", color: "var(--gf-color-accent-strong)", textAlign: "left" }}>
+                  <h2 style={{ fontSize: "var(--ccc-h4-size)", fontWeight: 600, marginBottom: "0.75rem", color: "var(--gf-color-accent-strong)", textAlign: "left" }}>
                     Cloud Provider Equivalents
                   </h2>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", justifyContent: "flex-start" }}>
@@ -178,20 +178,20 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
                           display: "flex",
                           flexDirection: "column",
                           padding: "0.75rem 1rem",
-                          border: "1px solid rgba(0,134,191,0.25)",
+                          border: "1px solid var(--gf-color-border-strong)",
                           borderRadius: "8px",
                           background: "var(--gf-color-surface)",
                           textDecoration: "none",
                           minWidth: "160px",
                         }}
                       >
-                        <span style={{ fontSize: "0.7rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "var(--gf-color-text-subtle)", marginBottom: "0.25rem" }}>
+                        <span style={{ fontSize: "var(--ccc-p-s-size)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em", color: "var(--gf-color-text-subtle)", marginBottom: "0.25rem" }}>
                           {csp.provider}
                         </span>
-                        <span style={{ fontSize: "0.9rem", fontWeight: 600, color: "var(--gf-color-accent)" }}>
+                        <span style={{ fontSize: "var(--ccc-p-m-size)", fontWeight: 600, color: "var(--gf-color-accent)" }}>
                           {csp.service}
                         </span>
-                        <span style={{ fontSize: "0.75rem", color: "var(--gf-color-text-subtle)", marginTop: "0.25rem" }}>
+                        <span style={{ fontSize: "var(--ccc-p-s-size)", color: "var(--gf-color-text-subtle)", marginTop: "0.25rem" }}>
                           View docs →
                         </span>
                       </a>
@@ -202,7 +202,7 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
               <ReleasesTable releases={svcInfo.releases} />
               {svcInfo.mappingReferences && svcInfo.mappingReferences.length > 0 && (
                 <div style={{ marginTop: "1.5rem", marginBottom: "1.5rem" }}>
-                  <h2 style={{ fontSize: "1.1rem", fontWeight: 600, marginBottom: "0.75rem", color: "var(--gf-color-accent-strong)", textAlign: "left" }}>
+                  <h2 style={{ fontSize: "var(--ccc-h4-size)", fontWeight: 600, marginBottom: "0.75rem", color: "var(--gf-color-accent-strong)", textAlign: "left" }}>
                     Mapping References
                   </h2>
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
@@ -211,25 +211,25 @@ export const CatalogCategoryPage: React.FC<Props> = ({ data, service }) => {
                         key={ref.id}
                         style={{
                           padding: "0.75rem 1rem",
-                          border: "1px solid rgba(0,134,191,0.25)",
+                          border: "1px solid var(--gf-color-border-strong)",
                           borderRadius: "8px",
                           background: "var(--gf-color-surface)",
                         }}
                       >
                         <div style={{ display: "flex", alignItems: "baseline", gap: "0.5rem", marginBottom: ref.description ? "0.4rem" : 0 }}>
                           {ref.url ? (
-                            <a href={ref.url} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, fontSize: "0.95rem", color: "var(--gf-color-accent)" }}>
+                            <a href={ref.url} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-accent)" }}>
                               {ref.title}
                             </a>
                           ) : (
-                            <span style={{ fontWeight: 600, fontSize: "0.95rem", color: "var(--gf-color-accent)" }}>{ref.title}</span>
+                            <span style={{ fontWeight: 600, fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-accent)" }}>{ref.title}</span>
                           )}
                           {ref.version && (
-                            <span style={{ fontSize: "0.75rem", color: "var(--gf-color-text-subtle)" }}>{ref.version}</span>
+                            <span style={{ fontSize: "var(--ccc-p-s-size)", color: "var(--gf-color-text-subtle)" }}>{ref.version}</span>
                           )}
                         </div>
                         {ref.description && (
-                          <p style={{ margin: 0, fontSize: "0.875rem", color: "var(--gf-color-text)", lineHeight: 1.6 }}>
+                          <p style={{ margin: 0, fontSize: "var(--ccc-p-m-size)", color: "var(--gf-color-text)", lineHeight: 1.6 }}>
                             {ref.description}
                           </p>
                         )}

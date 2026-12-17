@@ -1,8 +1,8 @@
 .intro {
   color: var(--gf-color-text-subtle);
-  font-size: 1.05rem;
+  font-size: var(--ccc-p-l-size);
   line-height: 1.75;
-  max-width: 780px;
+  max-width: var(--ccc-prose-width);
   text-align: center;
   margin: 0 auto 2rem auto;
 }
@@ -58,13 +58,13 @@
 .boxBody {
   margin: 0;
   line-height: 1.7;
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   flex-grow: 1;
 }
 
 .cta {
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   font-weight: 600;
   color: var(--gf-color-accent);
 }

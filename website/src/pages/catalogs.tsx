@@ -41,14 +41,14 @@ function CatalogTypeSection({ type, title, label }: { type: string; title: strin
           {label}
         </p>
       )}
-      <h2 style={{ margin: "0 0 1.5rem", color: "var(--gf-color-accent-strong)", lineHeight: 1.2, textAlign: "center" }}>
+      <h2 style={{ margin: "0 0 1.5rem", color: "var(--gf-color-heading)", lineHeight: 1.2, textAlign: "center" }}>
         {title}
       </h2>
 
       {body.trim() && (
         <div
           className="library-article-body"
-          style={{ color: "var(--gf-color-text)", lineHeight: 1.8, fontSize: "1.05rem" }}
+          style={{ color: "var(--gf-color-text)", lineHeight: 1.8, fontSize: "var(--ccc-p-l-size)" }}
         >
           <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
             {body}

@@ -6,12 +6,13 @@
 .breadcrumb {
   margin: 0 0 0.25rem;
   color: var(--gf-color-text-subtle);
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .pageTitle {
   margin-top: 0;
   margin-bottom: 1rem;
+  color: var(--gf-color-heading);
 }
 
 .versionPicker {
@@ -23,7 +24,7 @@
 }
 
 .versionLabel {
-  font-size: 0.85rem;
+  font-size: var(--ccc-p-s-size);
   color: var(--gf-color-text-subtle);
   margin-right: 0.25rem;
 }

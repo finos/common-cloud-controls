@@ -5,7 +5,7 @@
 
 .table {
   width: 100%;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   border-collapse: collapse;
   caption-side: bottom;
 }
@@ -48,6 +48,6 @@
 
 .caption {
   margin-top: 1rem;
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
 }

@@ -6,15 +6,16 @@
 .breadcrumb {
   margin: 0 0 0.25rem;
   color: var(--gf-color-text-subtle);
-  font-size: 0.9rem;
+  font-size: var(--ccc-p-m-size);
 }
 
 .pageTitle {
   margin-top: 0;
+  color: var(--gf-color-heading);
 }
 
 .entryId {
-  font-size: 0.85rem;
+  font-size: var(--ccc-p-m-size);
   color: var(--gf-color-text-subtle);
   margin-bottom: 1.5rem;
 }
@@ -24,6 +25,6 @@
 }
 
 .sectionTitle {
-  font-size: 1.1rem;
+  font-size: var(--ccc-h4-size);
   margin-bottom: 0.5rem;
 }

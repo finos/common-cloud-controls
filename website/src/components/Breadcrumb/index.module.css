@@ -1,26 +1,46 @@
+/* Same container as .page-layout so the trail lines up with the page content */
 .nav {
-  font-size: 0.875rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 0;
+  font-size: 1rem;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.separator {
   color: var(--gf-color-text-subtle);
-  margin-bottom: 1rem;
-  padding: 1.25rem 0;
 }
 
 .link {
-  padding: 0.25rem 0.75rem;
-  border-radius: 9999px;
-  color: var(--gf-color-text-subtle);
+  color: var(--gf-color-accent);
   text-decoration: none;
-  transition: background-color 0.15s;
 }
 
 .link:hover {
-  background: var(--gf-color-background);
-  color: var(--gf-color-text-subtle);
-  text-decoration: none;
+  color: var(--gf-color-accent);
+  text-decoration: underline;
 }
 
 .current {
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
-  background: var(--gf-color-background);
+  background-color: var(--gf-color-hover-bg);
+  color: var(--gf-color-hover-text);
+  font-weight: 600;
 }

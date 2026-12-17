@@ -18,7 +18,7 @@ export default function CFIRepositoryTemplate({ pageData }: { pageData: CFIRepos
 
   return (
     <Layout title={repository.description} description={`CFI test results from ${repository.url}`}>
-      <main className="container margin-vert--lg">
+      <main className={`container margin-bottom--lg ${styles.cfiPage}`}>
         <div className={styles.cfiMainLg}>
           <div className={styles.pageHeader}>
             <h1>{repository.description}</h1>

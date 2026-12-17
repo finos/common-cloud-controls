@@ -24,6 +24,6 @@
   border-radius: 9999px;
   background: var(--gf-color-background);
   color: var(--gf-color-text);
-  font-size: 0.875rem;
+  font-size: var(--ccc-p-s-size);
   font-weight: 500;
 }

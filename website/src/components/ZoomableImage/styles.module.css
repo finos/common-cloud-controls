@@ -13,7 +13,7 @@
   align-items: center;
   justify-content: center;
   padding: 2rem;
-  background: rgba(0, 0, 0, 0.85);
+  background: #000000d9;
 }
 
 .fullImage {
@@ -21,7 +21,7 @@
   max-height: 100%;
   cursor: default;
   border-radius: 6px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 10px 40px #00000080;
 }
 
 .closeButton {

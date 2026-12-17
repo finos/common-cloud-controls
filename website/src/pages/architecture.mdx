@@ -17,11 +17,13 @@ feeds the next stage.
 
 **Note:** This architecture combines a best-of-both-worlds approach using AI skills for drafting at each stage and then expert review and approval as a release gate.  Through this mechanism we hope to stay up-to-date with the latest advisories and governance as the threat landscape evolves.
 
-<figure style={{ margin: '2rem auto', maxWidth: '800px', overflow: 'hidden', aspectRatio: '960 / 1150' }}>
+{/* White panel, same as the light mode page, so the black labels and arrows stay readable in dark mode.
+    The SVG canvas is 960 x 1440 but the drawing ends around y=1090, so the image is cropped to 960 x 1110. */}
+<figure style={{ margin: '2rem auto', maxWidth: '800px', overflow: 'hidden', padding: '1rem', borderRadius: '8px', background: 'var(--ifm-color-white)' }}>
   <img
     src="/img/diagrams/pipeline-diagram.svg"
     alt="CCC pipeline diagram showing five stages from service creation through validation"
-    style={{ width: '100%', height: 'auto', display: 'block' }}
+    style={{ width: '100%', aspectRatio: '960 / 1110', objectFit: 'cover', objectPosition: 'top', display: 'block' }}
   />
 </figure>
 

@@ -10,7 +10,7 @@ export default function CFIHomeTemplate({ pageData }: { pageData: HomePageData }
 
   return (
     <Layout title="Compliant Financial Infrastructure" description="CFI behavioural compliance test results">
-      <main className="container margin-vert--lg">
+      <main className={`container margin-bottom--lg ${styles.cfiPage}`}>
         <div className={styles.cfiMainLg}>
           <div className={styles.pageHeader}>
             <h1>Compliant Financial Infrastructure</h1>

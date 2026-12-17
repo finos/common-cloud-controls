@@ -76,7 +76,7 @@ export const CatalogTypePage: React.FC<Props> = ({ data }) => {
               ))}
               <button
                 className={catalogStyles.typeBtn}
-                style={{ marginLeft: "auto", fontSize: "0.85rem" }}
+                style={{ marginLeft: "auto", fontSize: "var(--ccc-p-m-size)" }}
                 onClick={() => downloadFromGithub(yamlLink, yamlName)}
               >
                 Download file from GitHub
