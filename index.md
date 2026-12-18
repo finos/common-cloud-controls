@@ -46,7 +46,11 @@ Each entry also belongs to a **group** that describes its security or operationa
 
 ## Applicability Levels
 
-Each assessment requirement in a control catalog specifies **applicability levels** that indicate the sensitivity context in which the requirement applies. CCC uses the [Traffic Light Protocol (TLP) 2.0](https://www.first.org/tlp/) as the basis for these levels.
+Each assessment requirement in a control catalog specifies **applicability levels** that indicate when the requirement applies. CCC uses two kinds of levels together: sensitivity context (TLP) and testing type.
+
+### Sensitivity (TLP)
+
+CCC uses the [Traffic Light Protocol (TLP) 2.0](https://www.first.org/tlp/) for the sensitivity context in which a requirement applies.
 
 | Level | When It Applies |
 | --- | --- |
@@ -58,3 +62,14 @@ Each assessment requirement in a control catalog specifies **applicability level
 A requirement listed under all four levels is a universal baseline. A requirement listed only under `tlp-red` is an advanced hardening measure for the most sensitive environments. When adopting CCC controls, classify each workload by data sensitivity, map it to a TLP level, and apply all requirements whose applicability includes that level.
 
 For the full TLP specification, see the [official TLP 2.0 documentation](https://www.first.org/tlp/).
+
+### Testing type
+
+Assessment requirements may also declare how they can be evaluated. An AR can list one, both, or neither of these levels alongside its TLP values.
+
+| Level | When It Applies |
+| --- | --- |
+| **behavioural** | The requirement can be tested behaviourally.  This should be done in a non-production context as it may impact performance and is potentially destructive or changes configuration. It can be verified by exercising the live service (admit/deny probes, API calls, network reachability, and similar runtime checks). |
+| **policy** | The requirement can be evaluated from durable configuration or CSPM-style inspection (for example cluster settings, IAM bindings, admission policy objects, encryption flags, or logging destinations).  This is ideal for ensuring conformance on an ongoing basis and preventing configuration drift.  |
+
+Many requirements carry both `behavioural` and `policy` when configuration can be inspected and behaviour can also be proven at runtime. Requirements that are process- or evidence-only (for example periodic restore drills) may omit both testing-type levels and retain only TLP applicability.
