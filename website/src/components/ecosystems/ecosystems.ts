@@ -26,7 +26,7 @@ export const ecosystems: Ecosystem[] = [
   { slug: 'gemara', title: 'Gemara', logo: '/img/ecosystems/gemara.svg', screenshot: '/img/ecosystems/screenshots/gemara.png' },
   { slug: 'grc-store', title: 'GRC.Store', logo: '/img/ecosystems/grc-store.png', screenshot: '/img/ecosystems/screenshots/grc-store.png' },
   { slug: 'github-releases', title: 'GitHub Releases', logo: '/img/ecosystems/github-releases.svg', screenshot: '/img/ecosystems/screenshots/github-releases.png' },
-  { slug: 'calmsuite', title: 'CALMSuite', logo: '/img/ecosystems/calmsuite.png', screenshot: '/img/ecosystems/screenshots/calm.png' },
+  { slug: 'calmsuite', title: 'CALM', logo: '/img/ecosystems/calmsuite.png', screenshot: '/img/ecosystems/screenshots/calm.png' },
 ];
 
 export function getEcosystem(slug: string): Ecosystem | undefined {

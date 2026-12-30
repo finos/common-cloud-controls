@@ -81,7 +81,7 @@ const config: Config = {
             { to: '/ecosystems/gemara', label: 'Gemara' },
             { to: '/ecosystems/grc-store', label: 'GRC.Store' },
             { to: '/ecosystems/github-releases', label: 'GitHub releases' },
-            { to: '/ecosystems/calmsuite', label: 'CALMSuite' },
+            { to: '/ecosystems/calmsuite', label: 'CALM' },
           ],
         },
         { to: '/validators', label: 'Validators', position: 'right' },
