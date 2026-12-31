@@ -44,6 +44,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Configure a private cluster endpoint where possible and otherwise maintain a
           minimal allowlist of approved administration networks.
@@ -54,6 +56,8 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Use private endpoint connectivity, private DNS, and controlled administrative
           access paths from trusted networks. Note that an IAM-gated, DNS-based control-plane
@@ -105,6 +109,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Assign access to managed identity groups and review cloud access entries,
           ClusterRoleBindings, and RoleBindings against an approved entitlement inventory.
@@ -117,6 +122,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Replace broad roles with namespace-scoped roles that enumerate API groups,
           resources, and verbs. Use resource names where the verb supports them, such as
@@ -131,6 +138,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Enforce the restriction with admission policy and review existing non-system
           bindings for these groups. On services where system:authenticated includes any account of the
@@ -147,6 +155,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Treat escalate, bind, impersonate, certificate signing request approval, and write
           access to ValidatingWebhookConfigurations, MutatingWebhookConfigurations,
@@ -162,6 +171,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Set automountServiceAccountToken to false on service accounts and pod
           specifications by default and enable it only for workloads that require API access.
@@ -176,6 +186,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Keep workload creation in system and privileged namespaces with the platform
           administration group, and alert on new bindings that grant these permissions.
@@ -228,6 +239,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Use the CSP workload identity integration and assign one cloud permission set
           for each distinct workload responsibility.
@@ -241,6 +254,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Scan workload manifests, Secrets, ConfigMaps, environment variables, and mounted
           files for static cloud credentials and revoke any discovered credentials.
@@ -289,6 +304,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enforce registry allowlists and digest pinning with an admission policy.
       - id: CCC.K8S.CN04.AR02
@@ -299,6 +316,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Sign images during the approved build pipeline and enforce signature and
           provenance verification during admission.
@@ -310,6 +328,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Integrate continuously updated registry vulnerability results with the cluster's
           admission policy and remediate affected images before deployment.
@@ -354,6 +373,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enforce the Baseline standard through Pod Security Admission namespace labels or an
           equivalent admission policy. The Baseline standard blocks privileged execution,
@@ -370,6 +391,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Define secure defaults in workload templates and enforce the Restricted standard
           through admission policy before resources are persisted. The Restricted standard
@@ -414,6 +437,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enable a network-policy-capable data plane and deploy default-deny ingress and
           egress policies through the namespace provisioning process. Allow egress to the
@@ -429,6 +454,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Generate explicit application flow policies and test both expected connections
           and denied lateral or external connections.
@@ -470,6 +497,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Use a protected Kubernetes secret mechanism or an external secrets service, and
           verify that other service accounts in the namespace cannot read the secret.
@@ -482,6 +511,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Use namespace-scoped roles with resource names and audit service accounts that
           can read Secret resources. Permission to create pods in a namespace also allows
@@ -494,6 +525,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Enable the service's KMS envelope encryption for Kubernetes Secrets. Use a
           customer-managed key where CCC.Core.CN11 requires one.
@@ -506,6 +538,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Scan images and manifests for secret material before deployment and rotate any
           secret discovered in a static workload artifact.
@@ -518,6 +551,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use projected, time-bound service account tokens and remove Secrets of type
           kubernetes.io/service-account-token that are not explicitly approved.
@@ -560,6 +594,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Assign a cluster platform owner to maintain the allowlist through change control and
           continuously reconcile installed components against it.
@@ -571,6 +606,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Review the roles shipped with each chart or operator before installation, replace
           cluster-wide grants with namespace-scoped roles where possible, and admit its images
@@ -614,6 +650,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Monitor provider support calendars and inventory all control-plane and worker
           versions before support deadlines. The container runtime is supported as part of
@@ -627,6 +665,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use automatic upgrade channels and maintenance windows where available, and test
           upgrades in a representative non-production cluster before promotion.
@@ -639,6 +678,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Include managed add-ons, CSI and CNI components, ingress controllers, policy
           engines, and observability agents in the version inventory.
@@ -680,6 +721,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Restrict storage classes per namespace through admission policy or per-storage-class
           ResourceQuota limits, and use dedicated service accounts for stateful workloads.
@@ -691,6 +734,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Prefer dynamic provisioning and require sanitization or cryptographic erasure
           before reusing storage across ownership boundaries.
@@ -703,6 +747,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Provision a separate file share, directory, or access point for each namespace,
           such as a per-claim access point from the file storage CSI driver, and compare the
@@ -743,6 +788,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Test policy coverage across user and system namespaces, workload controllers,
           direct pod creation, and ephemeral container updates.
@@ -755,6 +802,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Separate policy administration from workload administration and alert on policy,
           webhook, namespace-label, and policy-scope changes.
@@ -766,6 +814,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Configure mandatory validation webhooks to fail closed and monitor webhook
           availability and certificate trust continuously.
@@ -810,6 +860,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Use provider-managed node authorization, disable the kubelet read-only port, and
           verify kubelet configuration and network reachability from outside approved
@@ -824,6 +876,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Disable interactive node access where possible and otherwise use an audited
           session-management or bastion service without public node addresses.
@@ -835,6 +889,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use workload identity federation, metadata concealment or hop limits, and network
           policy or node firewall controls. Where the service's metadata server intercepts
@@ -886,6 +941,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Apply LimitRanges for defaults and validate workload-specific requests and limits
           against tested capacity requirements. Set CPU limits where throttling is acceptable.
@@ -898,6 +955,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Provision namespace quotas from centrally governed templates and alert before
           consumption reaches each quota.
@@ -910,6 +969,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Set workload replica maxima, node-pool maxima, node provisioner limits, cloud
           quotas, budgets, and alerts that constrain the complete scaling chain.
@@ -948,6 +1009,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enable each CSP control-plane logging category, such as the api, audit, and
           authenticator log types, the kube-audit and kube-audit-admin categories, or the
@@ -963,6 +1026,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use a separate security logging boundary with retention protection and narrowly
           scoped read access for monitoring and investigation roles.
@@ -975,6 +1039,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Create detections for these security-sensitive Kubernetes audit events and test
           alert delivery regularly. CSP-level protective configuration changes are covered by
@@ -987,6 +1052,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Require authentication on in-cluster metrics endpoints, restrict RBAC access to
           metrics APIs, and scope read access in the cloud monitoring service.
@@ -1049,6 +1115,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enforce required cloud tags and Kubernetes labels during resource creation and
           continuously report missing or invalid values.
@@ -1061,6 +1129,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Protect policy-significant labels and tags with cloud policy, Kubernetes RBAC,
           admission policy, and alerts for unauthorized changes.
@@ -1101,6 +1171,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Integrate cluster authentication with a managed identity provider or cloud identity
           service and govern human access through centrally maintained identity lifecycle
@@ -1115,6 +1187,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Disable local cluster accounts, client certificate issuance for users, and legacy
           configuration-map identity mappings in favor of the service's managed access entries,
@@ -1165,6 +1239,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Separate infrastructure identities according to component responsibility and
           review their trust relationships and assignments together.
@@ -1177,6 +1253,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Replace shared, default, or general-purpose permissions with narrowly scoped
           identity assignments and continuously review their effective access. Avoid default
@@ -1222,6 +1299,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Provision worker pools from maintained image sources and verify image identity and
           support status during creation and replacement.
@@ -1232,6 +1311,8 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Enable the service's node boot-integrity protections, such as secure boot and a
           virtual TPM, and monitor their reported state throughout the worker-node lifecycle.
@@ -1280,6 +1361,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Enforce internal load balancer annotations or classes through admission policy,
           such as an internal scheme on AWS, an internal load balancer on Azure, or an
@@ -1292,6 +1374,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Set load balancer source ranges or the equivalent provider firewall rules, and
           reject externally scoped services that omit them.
@@ -1304,6 +1387,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Deny the externalIPs field through admission policy, because it can be used to
           intercept traffic destined for other addresses.
@@ -1314,6 +1398,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Expose workloads through internal or source-restricted load balancers instead of
           node ports, and deny type NodePort through admission policy. A zero NodePort
@@ -1354,6 +1439,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Select the regional or highly available control-plane tier of the service, where
           the service offers one. Where the service always runs the control plane across
@@ -1364,6 +1450,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Configure each worker pool with subnets or zones in multiple availability zones and
           size remaining capacity to carry workloads when one zone is lost.
@@ -1395,6 +1482,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Enforce mutual TLS through a service mesh or enable transparent node-to-node
           encryption in a network-policy-capable data plane. Verify that the encryption
@@ -1432,6 +1520,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use the cloud provider's managed backup service for Kubernetes or a cluster backup
           tool, and store backups in a separate account, project, or subscription. Retention
@@ -1491,6 +1580,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Enable the service's managed runtime threat detection or deploy an equivalent
           eBPF-based sensor, and route alerts for interactive shells in containers, unexpected

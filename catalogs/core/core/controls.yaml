@@ -15,6 +15,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Most cloud services enable TLS 1.3 by default. Where it is not
           already set, ensure that your services are configured or updated
@@ -28,6 +30,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Any time port 22 is exposed, ensure that it has a properly
           implemented SSH server with SSHv2 enabled and configured with
@@ -41,6 +45,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Review firewall, load balancer, and application configurations to
           ensure insecure protocols such as HTTP, FTP, and Telnet are not
@@ -58,6 +64,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Reference the IANA Service Name and Transport Protocol Port Number
           Registry for more information about correct protocol-to-port
@@ -71,6 +79,8 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Configure mTLS for all endpoints that process or transmit
           sensitive data. Ensure both client and server certificates are
@@ -113,6 +123,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Track certificate expiration dates and automate certificate
           renewal where possible. Use certificate management tools to ensure
@@ -124,6 +135,7 @@ controls:
           issuance.
         applicability:
           - tlp-amber
+          - policy
         recommendation: |
           Track certificate expiration dates and automate certificate
           renewal where possible. Use certificate management tools to ensure
@@ -135,6 +147,7 @@ controls:
           issuance.
         applicability:
           - tlp-red
+          - policy
         recommendation: |
           Track certificate expiration dates and automate certificate
           renewal where possible. Use certificate management tools to ensure
@@ -161,6 +174,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: |
           Maintain an up-to-date list of trusted and approved regions based
           on organizational policies. Validate the service's deployment
@@ -175,6 +190,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Maintain an up-to-date list of trusted and approved regions based
           on organizational policies. Validate that child resources can only
@@ -255,6 +271,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN09.AR02
         text: |
@@ -266,6 +283,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           No normal business operations should disable
           logs, as this could indicate an attempt to cover up unauthorized
@@ -280,6 +298,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           No normal business operations should result in the redirection of
           logs, as this could indicate an attempt to cover up unauthorized
@@ -293,6 +312,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Treat any change to a log destination as a security-relevant
           event. Publish it to the channel monitored by the security team so
@@ -360,6 +380,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
     threats:
       - reference-id: CCC
@@ -394,6 +416,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN11.AR02
         text: |
@@ -401,6 +424,7 @@ controls:
           within 180 days of issuance.
         applicability:
           - tlp-amber
+          - policy
         recommendation: ""
       - id: CCC.Core.CN11.AR03
         text: |
@@ -409,6 +433,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN11.AR04
         text: |
@@ -420,6 +445,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN11.AR05
         text: |
@@ -428,12 +454,14 @@ controls:
         applicability:
           - tlp-clear
           - tlp-green
+          - policy
       - id: CCC.Core.CN11.AR06
         text: |
           When encryption keys are used, the service MUST rotate active keys
           within 90 days of issuance.
         applicability:
           - tlp-red
+          - policy
     threats:
       - reference-id: CCC
         entries:
@@ -467,6 +495,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Use immutable storage solutions where possible. Implement backup
           retention policies that enforce a minimum retention period of 30
@@ -480,6 +509,7 @@ controls:
           - tlp-clear
           - tlp-green
           - tlp-amber
+          - policy
         recommendation: |
           Implement automated backup processes to ensure that backups are
           created regularly. Monitor backup schedules and verify that the
@@ -491,6 +521,7 @@ controls:
           14 days.
         applicability:
           - tlp-red
+          - policy
         recommendation: |
           Implement automated backup processes to ensure that backups are
           created regularly. Monitor backup schedules and verify that the
@@ -517,6 +548,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN03.AR02
         text: |
@@ -528,6 +560,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN03.AR03
         text: |
@@ -537,6 +570,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN03.AR04
         text: |
@@ -546,6 +580,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
     threats:
       - reference-id: CCC
@@ -575,6 +610,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR02
         text: |
@@ -586,6 +623,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR03
         text: |
@@ -598,6 +637,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR04
         text: |
@@ -606,6 +646,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR05
         text: |
@@ -614,6 +655,7 @@ controls:
           service exists.
         applicability:
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR06
         text: |
@@ -623,6 +665,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR07
         text: |
@@ -634,6 +678,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
       - id: CCC.Core.CN05.AR08
         text: |
@@ -643,6 +688,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: ""
     threats:
       - reference-id: CCC
@@ -682,6 +728,8 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
       - id: CCC.Core.CN04.AR02
         text: |
@@ -691,6 +739,8 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - behavioural
+          - policy
         recommendation: ""
       - id: CCC.Core.CN04.AR03
         text: |
@@ -699,6 +749,8 @@ controls:
           result of the attempt.
         applicability:
           - tlp-red
+          - behavioural
+          - policy
     threats:
       - reference-id: CCC
         entries:
@@ -725,6 +777,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Implement event publication mechanisms and alerts for patterns
           indicative of enumeration activities, such as repeated access
@@ -739,6 +792,7 @@ controls:
           - tlp-green
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Implement logging mechanisms to capture details of enumeration
           activities, including client identity, timestamps, and activity
@@ -826,6 +880,7 @@ controls:
         applicability:
           - tlp-amber
           - tlp-red
+          - policy
         recommendation: |
           Treat changes to logging, backup, encryption, deletion protection,
           public access restriction, and network access rules as protective
