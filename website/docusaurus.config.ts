@@ -55,6 +55,17 @@ const config: Config = {
     style: "dark",
     // Replace with your project's social card
     image: "img/logo/2023_FinosCCC_Horizontal.png",
+    // Drops out at the first nightly rebuild on or after the end date.
+    announcementBar:
+      new Date() < new Date("2027-02-01")
+        ? {
+            id: "2026-in-review",
+            content: '<a href="/blog/2026-in-review">Read our 2026 year in review</a>',
+            backgroundColor: "#1e3a8a",
+            textColor: "#ffffff",
+            isCloseable: true,
+          }
+        : undefined,
     navbar: {
       title: "",
       logo: {
@@ -141,6 +152,10 @@ const config: Config = {
         {
           label: "Contributors",
           href: "/contributors",
+        },
+        {
+          label: "Blog",
+          to: "/blog",
         },
         {
           label: "Github",
