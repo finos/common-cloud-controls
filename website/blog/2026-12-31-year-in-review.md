@@ -22,7 +22,7 @@ Managed Kubernetes is new this year. Everything in the release can be [downloade
 
 ## A shared format
 
-In June, every catalog was upgraded to version 1.2 of [Gemara](https://gemara.openssf.org), an open format for security and compliance information. Releases are checked against the format automatically before they’re published. That means any tool that reads Gemara can read CCC.
+In June, every catalog was upgraded to [Gemara](https://gemara.openssf.org), an open format for security and compliance information. The November release uses version 1.5. Releases are checked against the format automatically before they’re published. That means any tools that read Gemara Catalogs can read CCC.
 
 It also makes CCC easier to connect to other frameworks. Links to sources such as MITRE ATT&CK now live in their own files, so they can be updated without touching the controls.
 
