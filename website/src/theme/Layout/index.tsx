@@ -32,7 +32,9 @@ export default function Layout(props: Props): ReactNode {
 
       <SkipToContent />
 
-      <AnnouncementBar />
+      <div className={styles.announcementPopup}>
+        <AnnouncementBar />
+      </div>
 
       <div className={styles.pageLayout}>
         <Navbar />
